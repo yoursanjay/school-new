@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Navbar from "@/components/Navbar";
-import HomeFooter from "@/components/HomeFooter";
 import SchoolNewsClient from "@/components/school-news/SchoolNewsClient";
 
 export const metadata: Metadata = {
@@ -16,7 +15,6 @@ export default function CampusSchoolNewsPage() {
       <main id="school-news-main" className="w-full overflow-x-clip">
         <SchoolNewsClient />
       </main>
-      <HomeFooter />
     </>
   );
 }

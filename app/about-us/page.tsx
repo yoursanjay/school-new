@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Navbar from "@/components/Navbar";
-import HomeFooter from "@/components/HomeFooter";
 import AboutUsClient from "@/components/about-us/AboutUsClient";
 
 export const metadata: Metadata = {
@@ -16,7 +15,6 @@ export default function AboutUsPage() {
       <main id="hero" className="w-full overflow-x-clip">
         <AboutUsClient />
       </main>
-      <HomeFooter />
     </>
   );
 }

@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Navbar from "@/components/Navbar";
-import HomeFooter from "@/components/HomeFooter";
 import TransportPageContent from "@/components/transport/TransportPageContent";
 
 export const metadata: Metadata = {
@@ -16,7 +15,6 @@ export default function TransportPage() {
       <main>
         <TransportPageContent />
       </main>
-      <HomeFooter />
     </>
   );
 }

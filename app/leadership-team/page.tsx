@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Navbar from "@/components/Navbar";
-import HomeFooter from "@/components/HomeFooter";
 import LeadershipTeamClient from "@/components/leadership-team/LeadershipTeamClient";
 
 export const metadata: Metadata = {
@@ -16,7 +15,6 @@ export default function LeadershipTeamPage() {
       <main id="hero" className="w-full bg-[#fbf9f5] overflow-x-clip">
         <LeadershipTeamClient />
       </main>
-      <HomeFooter />
     </>
   );
 }

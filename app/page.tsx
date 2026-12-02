@@ -9,7 +9,6 @@ import HomeNewsUpdatesSection from "@/components/HomeNewsUpdatesSection";
 import NewsSection from "@/components/NewsSection";
 import ParentsTestimonialsSection from "@/components/ParentsTestimonialsSection";
 import SchoolFAQ from "@/components/school/SchoolFAQ";
-import HomeFooter from "@/components/HomeFooter";
 import { schoolMono, schoolSerif } from "@/components/school/typography";
 import SchoolJournal from "@/components/school/SchoolJournal";
 
@@ -34,7 +33,6 @@ export default function Home() {
           <NewsSection />
           <ParentsTestimonialsSection />
           <SchoolFAQ />
-          <HomeFooter />
         </div>
       </main>
     </>

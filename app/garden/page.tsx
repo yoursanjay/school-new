@@ -7,7 +7,6 @@ import FacilitiesSection from "@/components/FacilitiesSection";
 import GallerySection from "@/components/GallerySection";
 import StudentReviewsSection from "@/components/StudentReviewsSection";
 import AdmissionsSection from "@/components/AdmissionsSection";
-import CinematicFooter from "@/components/CinematicFooter";
 
 export default function GardenPage() {
   return (
@@ -22,7 +21,6 @@ export default function GardenPage() {
         <GallerySection />
         <StudentReviewsSection />
         <AdmissionsSection />
-        <CinematicFooter />
       </main>
     </>
   );

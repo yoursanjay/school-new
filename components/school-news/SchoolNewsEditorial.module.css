@@ -22,10 +22,8 @@
 .hero h1 { max-width: 570px; margin: 0; color: var(--navy); font-size: 3.6rem; font-weight: 850; line-height: 1.04; }
 .hero h1 span { color: var(--ocean); }
 .heroDescription { max-width: 470px; margin: 17px 0 20px; font-size: 0.98rem; line-height: 1.58; }
-.primaryLink,.inlineLink { display: inline-flex; min-height: 42px; align-items: center; justify-content: center; gap: 10px; border: 0; border-radius: 999px; background: var(--ocean); color: var(--white); cursor: pointer; font: inherit; font-size: 0.82rem; font-weight: 800; padding: 0 18px; text-decoration: none; transition: background-color 180ms ease, transform 180ms ease; }
-.primaryLink:hover,.inlineLink:hover { transform: translateY(-2px); background: var(--navy); }
-.primaryLink svg,.inlineLink svg,.textLink svg { width: 16px; height: 16px; transition: transform 180ms ease; }
-.primaryLink:hover svg,.inlineLink:hover svg,.textLink:hover svg { transform: translateX(4px); }
+.primaryLink,.inlineLink { display: inline-flex; min-height: 42px; align-items: center; justify-content: center; gap: 10px; border: 0; border-radius: 999px; background: var(--ocean); color: var(--white); cursor: pointer; font: inherit; font-size: 0.82rem; font-weight: 800; padding: 0 18px; text-decoration: none; transition: background-color 300ms cubic-bezier(0.2,0.8,0.2,1), transform 300ms cubic-bezier(0.2,0.8,0.2,1), box-shadow 300ms cubic-bezier(0.2,0.8,0.2,1), filter 300ms cubic-bezier(0.2,0.8,0.2,1), text-shadow 300ms cubic-bezier(0.2,0.8,0.2,1); }
+.primaryLink svg,.inlineLink svg,.textLink svg { width: 16px; height: 16px; transition: transform 300ms cubic-bezier(0.2,0.8,0.2,1); }
 .primaryLink:focus-visible,.inlineLink:focus-visible,.textLink:focus-visible,.cardImage:focus-visible,.dialogClose:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
 .heroVisual { position: relative; min-height: 420px; align-self: stretch; }
 .heroHalo,.heroHaloBack { position: absolute; top: 50%; left: 50%; width: min(78%, 390px); aspect-ratio: 1; border-radius: 50%; transform: translate(-50%,-50%); }
@@ -38,12 +36,11 @@
 .heroOrbOne { top: -54px; left: -40px; }
 .heroOrbTwo { right: -52px; bottom: -55px; background: var(--cyan); }
 
-.highlightsSection { position: relative; z-index: 1; padding-block: 24px 34px; background: var(--white); }
+.highlightsSection { position: relative; z-index: 1; padding-block: 90px; background: var(--white); }
 .highlightsGrid { display: grid; grid-template-columns: 0.95fr 1fr; align-items: center; gap: clamp(32px, 6vw, 84px); }
 .newsCollage { position: relative; width: 100%; min-height: 330px; }
 .collagePhoto { position: absolute; width: 39%; aspect-ratio: 1; overflow: hidden; border-radius: 42%; clip-path: polygon(50% 0,100% 50%,50% 100%,0 50%); filter: drop-shadow(0 8px 10px rgba(28,45,67,.16)); }
-.collagePhoto img { object-fit: cover; transition: transform 450ms ease; }
-.collagePhoto:hover img { transform: scale(1.08); }
+.collagePhoto img { object-fit: cover; transition: transform 300ms cubic-bezier(0.2,0.8,0.2,1); }
 .collagePhoto:nth-child(1) { top: 24%; left: 1%; }
 .collagePhoto:nth-child(2) { top: 2%; left: 31%; width: 34%; }
 .collagePhoto:nth-child(3) { top: 20%; right: 0; width: 42%; }
@@ -61,70 +58,61 @@
 .wave path { fill: currentColor; }
 .waveTop { top: -1px; }
 .waveBottom { bottom: -1px; }
-.achievements { padding-block: 66px 56px; }
-.achievementGrid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 18px; }
-.achievementCard { min-height: 108px; display: grid; grid-template-columns: 38px 1fr; align-content: center; align-items: center; column-gap: 12px; padding: 17px 18px; border-radius: 8px; background: var(--white); color: var(--navy); box-shadow: 0 8px 20px rgba(28,45,67,.14); transition: transform 220ms ease, box-shadow 220ms ease; }
-.achievementCard:hover { transform: translateY(-4px); box-shadow: 0 13px 25px rgba(28,45,67,.2); }
+.achievements { padding-block: 90px; }
+.achievementGrid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 28px; }
+.achievementCard { min-height: 108px; display: grid; grid-template-columns: 38px 1fr; align-content: center; align-items: center; column-gap: 12px; padding: 17px 18px; border-radius: 8px; background: var(--white); color: var(--navy); box-shadow: 0 8px 20px rgba(28,45,67,.14); transition: transform 300ms cubic-bezier(0.2,0.8,0.2,1), translate 300ms cubic-bezier(0.2,0.8,0.2,1), scale 300ms cubic-bezier(0.2,0.8,0.2,1), box-shadow 300ms cubic-bezier(0.2,0.8,0.2,1); }
 .achievementCard > svg { width: 30px; height: 30px; grid-row: span 2; color: var(--ocean); }
 .achievementCard h2 { margin: 0; font-size: 0.94rem; font-weight: 800; line-height: 1.2; }
 .achievementCard p { margin: 4px 0 0; font-size: 0.72rem; line-height: 1.35; }
 
-.whiteSection { padding-block: 32px 46px; background: var(--white); }
+.whiteSection { padding-block: 90px; background: var(--white); }
 .sectionHeading { display: flex; align-items: center; justify-content: center; gap: 10px; margin: 0 0 23px; text-align: center; }
 .sectionHeading h2 { margin: 0; color: var(--navy); font-size: 1.8rem; font-weight: 850; line-height: 1.15; }
 .sectionHeading > span { font-size: 1.45rem; }
 .lightHeading h2 { color: var(--white); }
-.cardGrid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 20px; }
-.activityCard,.classCard { overflow: hidden; border: 1px solid rgba(149,211,232,.55); border-radius: 8px; background: var(--white); box-shadow: 0 8px 20px rgba(28,45,67,.08); text-align: center; transition: transform 220ms ease, box-shadow 220ms ease; }
-.activityCard:hover,.classCard:hover { transform: translateY(-5px); box-shadow: 0 14px 28px rgba(28,45,67,.16); }
+.cardGrid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 28px; }
+.activityCard,.classCard { overflow: hidden; border: 1px solid rgba(149,211,232,.55); border-radius: 8px; background: var(--white); box-shadow: 0 8px 20px rgba(28,45,67,.08); text-align: center; transition: transform 300ms cubic-bezier(0.2,0.8,0.2,1), translate 300ms cubic-bezier(0.2,0.8,0.2,1), scale 300ms cubic-bezier(0.2,0.8,0.2,1), box-shadow 300ms cubic-bezier(0.2,0.8,0.2,1); }
 .cardImage { position: relative; display: block; aspect-ratio: 2.2 / 1; overflow: hidden; }
-.cardImage img { object-fit: cover; transition: transform 450ms ease; }
-.cardImage:hover img,.activityCard:hover .cardImage img,.classCard:hover .cardImage img { transform: scale(1.06); }
+.cardImage img { object-fit: cover; transition: transform 300ms cubic-bezier(0.2,0.8,0.2,1); }
 .cardBody { padding: 12px 14px 14px; }
-.cardBody h3 { margin: 0 0 2px; color: var(--navy); font-size: 1rem; font-weight: 800; line-height: 1.25; transition: color 180ms ease; }
-.activityCard:hover .cardBody h3 { color: var(--ocean); }
+.cardBody h3 { margin: 0 0 2px; color: var(--navy); font-size: 1rem; font-weight: 800; line-height: 1.25; transition: color 300ms cubic-bezier(0.2,0.8,0.2,1); }
 .cardBody p { margin: 0 0 5px; font-size: 0.78rem; line-height: 1.4; }
-.textLink { display: inline-flex; align-items: center; gap: 5px; color: var(--ocean); font-size: 0.76rem; font-weight: 800; text-decoration: none; }
-.textLink:hover { color: var(--navy); }
+.textLink { position: relative; display: inline-flex; align-items: center; gap: 5px; color: var(--ocean); font-size: 0.76rem; font-weight: 800; text-decoration: none; transition: color 300ms cubic-bezier(0.2,0.8,0.2,1); }
+.textLink::after { position: absolute; right: 0; bottom: -2px; left: 0; height: 1px; background: currentColor; content: ""; transform: scaleX(0); transform-origin: left; transition: transform 300ms cubic-bezier(0.2,0.8,0.2,1); }
+a.eyebrow { position: relative; }
+a.eyebrow::after { position: absolute; right: 14px; bottom: 4px; left: 14px; height: 1px; background: currentColor; content: ""; transform: scaleX(0); transform-origin: left; transition: transform 300ms cubic-bezier(0.2,0.8,0.2,1); }
 
-.featuredSection { position: relative; overflow: hidden; padding-block: 34px; background: var(--ice); }
+.featuredSection { position: relative; overflow: hidden; padding-block: 90px; background: var(--ice); }
 .featuredGrid { display: grid; grid-template-columns: 1.1fr 0.9fr; align-items: center; gap: clamp(25px,4vw,52px); }
 .featuredImage { position: relative; min-height: 270px; overflow: hidden; border-radius: 8px; box-shadow: 0 12px 28px rgba(28,45,67,.18); }
-.featuredImage img { object-fit: cover; transition: transform 500ms ease; }
-.featuredImage:hover img { transform: scale(1.04); }
+.featuredImage img { object-fit: cover; transition: transform 300ms cubic-bezier(0.2,0.8,0.2,1); }
 .latestBadge { display: inline-flex; padding: 5px 12px; border-radius: 999px; background: var(--gold); color: var(--navy); font-size: 0.68rem; font-weight: 900; text-transform: uppercase; }
 .featuredCopy h2 { margin: 12px 0 8px; color: var(--navy); font-size: 1.7rem; font-weight: 850; line-height: 1.18; }
 .featuredCopy > p { margin: 0 0 12px; font-size: 0.9rem; line-height: 1.5; }
 .dateLine { display: flex; align-items: center; gap: 7px; color: var(--navy); font-size: 0.78rem !important; font-weight: 750; }
 .dateLine svg { width: 15px; height: 15px; color: var(--ocean); }
 .inlineLink { min-height: 0; border-radius: 0; background: transparent; color: var(--ocean); padding: 0; }
-.inlineLink:hover { background: transparent; color: var(--navy); transform: none; }
-.inlineLink:hover svg { transform: translateX(4px); }
-.classesSection { padding-block: 60px 76px; }
+.classesSection { padding-block: 90px; }
 .classCard .cardImage { aspect-ratio: 2.35 / 1; }
 
-.teacherGrid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 18px; max-width: 930px; margin-inline: auto; }
-.teacherCard { min-height: 160px; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 15px; border: 1px solid rgba(149,211,232,.54); border-radius: 8px; background: var(--white); box-shadow: 0 8px 22px rgba(28,45,67,.06); text-align: center; transition: transform 220ms ease, box-shadow 220ms ease; }
-.teacherCard:hover { transform: translateY(-4px); box-shadow: 0 14px 26px rgba(28,45,67,.14); }
+.teacherGrid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 28px; max-width: 930px; margin-inline: auto; }
+.teacherCard { min-height: 160px; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 15px; border: 1px solid rgba(149,211,232,.54); border-radius: 8px; background: var(--white); box-shadow: 0 8px 22px rgba(28,45,67,.06); text-align: center; transition: transform 300ms cubic-bezier(0.2,0.8,0.2,1), translate 300ms cubic-bezier(0.2,0.8,0.2,1), scale 300ms cubic-bezier(0.2,0.8,0.2,1), box-shadow 300ms cubic-bezier(0.2,0.8,0.2,1); }
 .teacherPhoto { position: relative; width: 76px; height: 76px; overflow: hidden; border: 4px solid var(--ice); border-radius: 50%; background: var(--ice); }
-.teacherPhoto img { object-fit: cover; transition: transform 400ms ease; }
-.teacherCard:hover .teacherPhoto img { transform: scale(1.09); }
+.teacherPhoto img { object-fit: cover; transition: transform 300ms cubic-bezier(0.2,0.8,0.2,1); }
 .teacherCard h3 { margin: 7px 0 1px; font-size: 0.85rem; font-weight: 800; }
 .teacherCard p { max-width: 240px; margin: 0; color: var(--ocean); font-size: 0.66rem; line-height: 1.35; }
 
-.testimonialsSection { padding-block: 66px 74px; }
-.testimonialGrid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 20px; max-width: 980px; margin-inline: auto; }
-.testimonialCard { display: grid; grid-template-columns: 32px 1fr; gap: 13px; align-items: start; min-height: 110px; padding: 18px; border-radius: 8px; background: var(--white); color: var(--navy); }
+.testimonialsSection { padding-block: 90px; }
+.testimonialGrid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 28px; max-width: 980px; margin-inline: auto; }
+.testimonialCard { display: grid; grid-template-columns: 32px 1fr; gap: 13px; align-items: start; min-height: 110px; padding: 18px; border-radius: 8px; background: var(--white); color: var(--navy); transition: transform 300ms cubic-bezier(0.2,0.8,0.2,1), translate 300ms cubic-bezier(0.2,0.8,0.2,1), scale 300ms cubic-bezier(0.2,0.8,0.2,1), box-shadow 300ms cubic-bezier(0.2,0.8,0.2,1); }
 .testimonialCard > svg { width: 28px; height: 28px; color: var(--ocean); }
 .testimonialCard p { margin: 0 0 11px; font-size: 0.82rem; font-weight: 600; line-height: 1.45; }
 .testimonialCard span { color: var(--ocean); font-size: 0.7rem; font-weight: 800; }
 
 .galleryGrid { display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); gap: 12px; }
 .galleryPhoto { position: relative; aspect-ratio: 1.5 / 1; overflow: hidden; border-radius: 7px; background: var(--ice); }
-.galleryPhoto img { object-fit: cover; transition: transform 420ms ease; }
-.galleryPhoto > span { position: absolute; inset: 0; background: rgba(32,112,156,0); transition: background-color 300ms ease; }
-.galleryPhoto:hover img { transform: scale(1.06); }
-.galleryPhoto:hover > span { background: rgba(32,112,156,.12); }
+.galleryPhoto img { object-fit: cover; transition: transform 300ms cubic-bezier(0.2,0.8,0.2,1); }
+.galleryPhoto > span { position: absolute; inset: 0; background: rgba(32,112,156,0); transition: background-color 300ms cubic-bezier(0.2,0.8,0.2,1); }
 .galleryAction { display: flex; justify-content: center; margin-top: 20px; }
 
 .dialogBackdrop { position: fixed; z-index: 100; inset: 0; display: grid; place-items: center; padding: 20px; background: rgba(28,45,67,.78); }
@@ -139,6 +127,24 @@
 
 .revealReady [data-reveal] { opacity: 0; transform: translateY(14px); transition: opacity 550ms ease, transform 550ms ease; }
 .revealReady [data-reveal].revealed { opacity: 1; transform: translateY(0); }
+.page.revealReady .achievementCard,.page.revealReady .activityCard,.page.revealReady .classCard,.page.revealReady .teacherCard,.page.revealReady .testimonialCard { transition: opacity 550ms ease, transform 550ms ease, translate 300ms cubic-bezier(0.2,0.8,0.2,1), scale 300ms cubic-bezier(0.2,0.8,0.2,1), box-shadow 300ms cubic-bezier(0.2,0.8,0.2,1); }
+
+@media (hover: hover) and (pointer: fine) {
+  .primaryLink:hover { transform: translateY(-2px); background: var(--navy); box-shadow: 0 8px 18px rgba(28,45,67,.18); filter: brightness(1.04); }
+  .inlineLink:hover { transform: translateY(-2px); background: transparent; color: var(--navy); filter: brightness(1.04); text-shadow: 0 1px 6px rgba(28,45,67,.14); }
+  a.eyebrow:hover::after { transform: scaleX(1); }
+  .primaryLink:hover svg,.inlineLink:hover svg,.textLink:hover svg { transform: translateX(4px) scale(1.1); }
+  .textLink:hover { color: var(--navy); }
+  .textLink:hover::after { transform: scaleX(1); }
+  .collagePhoto:hover img,.cardImage:hover img,.page .activityCard:hover .cardImage img,.page .classCard:hover .cardImage img,.featuredImage:hover img,.teacherCard:hover .teacherPhoto img,.galleryPhoto:hover img { transform: scale(1.04); }
+  .page .achievementCard:hover,.page .activityCard:hover,.page .classCard:hover,.page .teacherCard:hover,.page .testimonialCard:hover { translate: 0 -6px; scale: 1.02; }
+  .page .achievementCard:hover { box-shadow: 0 14px 28px rgba(28,45,67,.2); }
+  .page .activityCard:hover,.page .classCard:hover { box-shadow: 0 16px 30px rgba(28,45,67,.18); }
+  .activityCard:hover .cardBody h3 { color: var(--ocean); }
+  .page .teacherCard:hover { box-shadow: 0 16px 28px rgba(28,45,67,.16); }
+  .page .testimonialCard:hover { box-shadow: 0 12px 24px rgba(28,45,67,.12); }
+  .galleryPhoto:hover > span { background: rgba(32,112,156,.12); }
+}
 
 @media (max-width: 900px) {
   .shell { width: min(100% - 40px,720px); }
@@ -146,6 +152,7 @@
   .heroInner { gap: 12px; }
   .heroVisual { min-height: 390px; }
   .newsCollage { min-height: 290px; }
+  .highlightsSection,.achievements,.whiteSection,.featuredSection,.classesSection,.testimonialsSection { padding-block: 70px; }
   .achievementGrid { grid-template-columns: repeat(2,minmax(0,1fr)); }
   .galleryGrid { grid-template-columns: repeat(4,minmax(0,1fr)); }
 }
@@ -160,26 +167,26 @@
   .heroVisual { min-height: 250px; margin-inline: -5px; }
   .heroHalo { width: min(68%,300px); }
   .heroHaloBack { width: min(60%,270px); }
-  .highlightsSection { padding-block: 22px 30px; }
+  .highlightsSection { padding-block: 55px; }
   .highlightsGrid { grid-template-columns: 1fr; gap: 15px; }
   .newsCollage { width: min(100%,430px); min-height: 0; aspect-ratio: 1.35 / 1; margin-inline: auto; }
   .highlightsCopy h2 { font-size: 1.8rem; }
-  .achievements { padding-block: 55px 45px; }
+  .achievements { padding-block: 55px; }
   .achievementGrid { gap: 10px; }
   .achievementCard { min-height: 100px; grid-template-columns: 28px 1fr; gap: 8px; padding: 12px; }
   .achievementCard > svg { width: 24px; height: 24px; }
   .achievementCard h2 { font-size: 0.82rem; }
   .achievementCard p { font-size: 0.67rem; }
-  .whiteSection { padding-block: 28px 36px; }
+  .whiteSection { padding-block: 55px; }
   .sectionHeading h2 { font-size: 1.55rem; }
   .cardGrid { grid-template-columns: 1fr; gap: 14px; }
   .activityCard,.classCard { width: 100%; max-width: 440px; margin-inline: auto; }
   .cardImage { aspect-ratio: 2.1 / 1; }
-  .featuredSection { padding-block: 25px; }
+  .featuredSection { padding-block: 55px; }
   .featuredGrid { grid-template-columns: 1fr; gap: 18px; }
   .featuredImage { min-height: 220px; }
   .featuredCopy h2 { font-size: 1.45rem; }
-  .classesSection { padding-block: 54px 62px; }
+  .classesSection { padding-block: 55px; }
   .classCard .cardImage { aspect-ratio: 2.1 / 1; }
   .teacherGrid { grid-template-columns: 1fr; }
   .teacherGrid { gap: 9px; }
@@ -187,7 +194,7 @@
   .teacherPhoto { width: 62px; height: 62px; }
   .teacherCard h3 { font-size: 0.75rem; }
   .teacherCard p { font-size: 0.61rem; }
-  .testimonialsSection { padding-block: 56px 62px; }
+  .testimonialsSection { padding-block: 55px; }
   .testimonialGrid { grid-template-columns: 1fr; gap: 10px; }
   .testimonialCard { min-height: auto; padding: 15px; }
   .galleryGrid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 9px; }
@@ -202,5 +209,7 @@
 
 @media (prefers-reduced-motion: reduce) {
   .page *, .page *::before, .page *::after { scroll-behavior: auto !important; transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+  .page .primaryLink:hover,.page .inlineLink:hover,.page .achievementCard:hover,.page .activityCard:hover,.page .classCard:hover,.page .teacherCard:hover,.page .testimonialCard:hover,.page .primaryLink:hover svg,.page .inlineLink:hover svg,.page .eyebrow:hover::after,.page .textLink:hover svg,.page .textLink:hover::after,.page .collagePhoto:hover img,.page .cardImage:hover img,.page .activityCard:hover .cardImage img,.page .classCard:hover .cardImage img,.page .featuredImage:hover img,.page .teacherCard:hover .teacherPhoto img,.page .galleryPhoto:hover img { transform: none !important; }
+  .page .achievementCard:hover,.page .activityCard:hover,.page .classCard:hover,.page .teacherCard:hover,.page .testimonialCard:hover { translate: none !important; scale: none !important; }
   .revealReady [data-reveal] { opacity: 1; transform: none; }
 }

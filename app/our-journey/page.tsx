@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Navbar from "@/components/Navbar";
-import HomeFooter from "@/components/HomeFooter";
 import OurJourneyClient from "@/components/our-journey/OurJourneyClient";
 
 export const metadata: Metadata = {
@@ -19,7 +18,6 @@ export default function OurJourneyPage() {
       >
         <OurJourneyClient />
       </main>
-      <HomeFooter />
     </>
   );
 }
