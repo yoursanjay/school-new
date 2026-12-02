@@ -14,6 +14,7 @@
 
 ### Phase 1: Transport Page Refresh
 **Goal**: Families can understand the school's transport services and safety practices through a clear, trustworthy, polished `/transport` page.
+**Mode:** mvp
 **Depends on**: Nothing (first phase)
 **Requirements**: HERO-01, SERV-01, SERV-02, SAFE-01, ROUT-01, GUID-01, PARN-01, CTA-01, SITE-01, RESP-01, A11Y-01, MOTN-01, SEO-01, SCOPE-01
 **Success Criteria** (what must be TRUE):
