@@ -6,6 +6,8 @@ import Link from "next/link";
 import {
   ArrowRight,
   CalendarDays,
+  ChevronLeft,
+  ChevronRight,
   GraduationCap,
   HeartHandshake,
   Megaphone,
@@ -135,7 +137,12 @@ function SectionHeading({ title, light = false }: { title: string; light?: boole
 export default function SchoolNewsEditorial() {
   const pageRef = useRef<HTMLDivElement | null>(null);
   const closeButtonRef = useRef<HTMLButtonElement | null>(null);
+  const galleryCloseButtonRef = useRef<HTMLButtonElement | null>(null);
   const [selectedStory, setSelectedStory] = useState<NewsArticle | null>(null);
+  const [selectedGalleryIndex, setSelectedGalleryIndex] = useState<number | null>(null);
+  const isGalleryOpen = selectedGalleryIndex !== null;
+  const selectedGalleryPhoto =
+    selectedGalleryIndex === null ? null : gallery[selectedGalleryIndex];
 
   useEffect(() => {
     const page = pageRef.current;
@@ -179,6 +186,51 @@ export default function SchoolNewsEditorial() {
       previousFocus?.focus();
     };
   }, [selectedStory]);
+
+  useEffect(() => {
+    if (!isGalleryOpen) return;
+    const previousFocus = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+    const previousOverflow = document.body.style.overflow;
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") {
+        setSelectedGalleryIndex(null);
+      } else if (event.key === "ArrowLeft") {
+        event.preventDefault();
+        setSelectedGalleryIndex((index) =>
+          index === null ? null : (index - 1 + gallery.length) % gallery.length,
+        );
+      } else if (event.key === "ArrowRight") {
+        event.preventDefault();
+        setSelectedGalleryIndex((index) =>
+          index === null ? null : (index + 1) % gallery.length,
+        );
+      } else if (event.key === "Tab") {
+        const buttons =
+          galleryCloseButtonRef.current?.parentElement?.querySelectorAll<HTMLButtonElement>(
+            "button:not(:disabled)",
+          );
+        if (!buttons?.length) return;
+        const firstButton = buttons[0];
+        const lastButton = buttons[buttons.length - 1];
+        if (event.shiftKey && document.activeElement === firstButton) {
+          event.preventDefault();
+          lastButton.focus();
+        } else if (!event.shiftKey && document.activeElement === lastButton) {
+          event.preventDefault();
+          firstButton.focus();
+        }
+      }
+    };
+
+    document.body.style.overflow = "hidden";
+    document.addEventListener("keydown", onKeyDown);
+    galleryCloseButtonRef.current?.focus();
+    return () => {
+      document.body.style.overflow = previousOverflow;
+      document.removeEventListener("keydown", onKeyDown);
+      previousFocus?.focus();
+    };
+  }, [isGalleryOpen]);
 
   const openStory = () => setSelectedStory(featuredStory);
 
@@ -363,10 +415,17 @@ export default function SchoolNewsEditorial() {
           <SectionHeading title="Our Gallery" />
           <div className={styles.galleryGrid}>
             {gallery.map((photo, index) => (
-              <div className={styles.galleryPhoto} key={`${photo.src}-${index}`} data-reveal>
+              <button
+                type="button"
+                className={styles.galleryPhoto}
+                key={`${photo.src}-${index}`}
+                data-reveal
+                aria-label={`Open image ${index + 1}: ${photo.alt}`}
+                onClick={() => setSelectedGalleryIndex(index)}
+              >
                 <Image src={photo.src} alt={photo.alt} fill sizes="(max-width: 600px) 44vw, (max-width: 1024px) 22vw, 18vw" />
                 <span aria-hidden="true" />
-              </div>
+              </button>
             ))}
           </div>
           <div className={styles.galleryAction} data-reveal>
@@ -374,6 +433,69 @@ export default function SchoolNewsEditorial() {
           </div>
         </div>
       </section>
+
+      {selectedGalleryPhoto && selectedGalleryIndex !== null && (
+        <div
+          className={styles.galleryLightboxBackdrop}
+          role="dialog"
+          aria-modal="true"
+          aria-label="School photo gallery"
+          onClick={(event) => {
+            if (event.target === event.currentTarget) setSelectedGalleryIndex(null);
+          }}
+        >
+          <button
+            ref={galleryCloseButtonRef}
+            type="button"
+            className={styles.galleryLightboxClose}
+            aria-label="Close image viewer"
+            onClick={() => setSelectedGalleryIndex(null)}
+          >
+            <X aria-hidden="true" />
+          </button>
+          <button
+            type="button"
+            className={`${styles.galleryLightboxArrow} ${styles.galleryLightboxPrevious}`}
+            aria-label="Previous image"
+            onClick={() =>
+              setSelectedGalleryIndex((index) =>
+                index === null ? null : (index - 1 + gallery.length) % gallery.length,
+              )
+            }
+          >
+            <ChevronLeft aria-hidden="true" />
+          </button>
+          <figure className={styles.galleryLightboxPanel}>
+            <div className={styles.galleryLightboxImage}>
+              <Image
+                src={selectedGalleryPhoto.src}
+                alt={selectedGalleryPhoto.alt}
+                fill
+                sizes="(max-width: 700px) 94vw, 1100px"
+                loading="eager"
+              />
+            </div>
+            <figcaption className={styles.galleryLightboxCaption} aria-live="polite">
+              <span>{selectedGalleryPhoto.alt}</span>
+              <span className={styles.galleryLightboxCount}>
+                {selectedGalleryIndex + 1} / {gallery.length}
+              </span>
+            </figcaption>
+          </figure>
+          <button
+            type="button"
+            className={`${styles.galleryLightboxArrow} ${styles.galleryLightboxNext}`}
+            aria-label="Next image"
+            onClick={() =>
+              setSelectedGalleryIndex((index) =>
+                index === null ? null : (index + 1) % gallery.length,
+              )
+            }
+          >
+            <ChevronRight aria-hidden="true" />
+          </button>
+        </div>
+      )}
 
       {selectedStory && (
         <div
