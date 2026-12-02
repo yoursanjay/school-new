@@ -48,25 +48,26 @@
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| HERO-01 | Pending roadmap | Pending |
-| SERV-01 | Pending roadmap | Pending |
-| SERV-02 | Pending roadmap | Pending |
-| SAFE-01 | Pending roadmap | Pending |
-| ROUT-01 | Pending roadmap | Pending |
-| GUID-01 | Pending roadmap | Pending |
-| PARN-01 | Pending roadmap | Pending |
-| CTA-01 | Pending roadmap | Pending |
-| SITE-01 | Pending roadmap | Pending |
-| RESP-01 | Pending roadmap | Pending |
-| A11Y-01 | Pending roadmap | Pending |
-| MOTN-01 | Pending roadmap | Pending |
-| SEO-01 | Pending roadmap | Pending |
-| SCOPE-01 | Pending roadmap | Pending |
+| HERO-01 | Phase 1 | Pending |
+| SERV-01 | Phase 1 | Pending |
+| SERV-02 | Phase 1 | Pending |
+| SAFE-01 | Phase 1 | Pending |
+| ROUT-01 | Phase 1 | Pending |
+| GUID-01 | Phase 1 | Pending |
+| PARN-01 | Phase 1 | Pending |
+| CTA-01 | Phase 1 | Pending |
+| SITE-01 | Phase 1 | Pending |
+| RESP-01 | Phase 1 | Pending |
+| A11Y-01 | Phase 1 | Pending |
+| MOTN-01 | Phase 1 | Pending |
+| SEO-01 | Phase 1 | Pending |
+| SCOPE-01 | Phase 1 | Pending |
 
 **Coverage:**
 - v1 requirements: 14 total
-- Mapped to phases: 0
-- Unmapped: 14
+- Mapped to phases: 14
+- Unmapped: 0
+- Coverage: 100%
 
 ---
 *Requirements defined: 2026-12-02*
