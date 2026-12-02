@@ -14,18 +14,18 @@
 }
 
 .shell { width: min(100% - 48px, 1180px); margin-inline: auto; }
-.hero { position: relative; min-height: 460px; overflow: hidden; background: var(--ice); }
-.heroInner { position: relative; z-index: 1; display: grid; min-height: 460px; grid-template-columns: 1fr 1fr; align-items: center; gap: 30px; }
-.heroCopy { position: relative; z-index: 2; max-width: 530px; padding-block: 24px; }
+.hero { position: relative; min-height: 393px; overflow: hidden; background: var(--ice); }
+.heroInner { position: relative; z-index: 1; display: grid; width: min(100% - 40px,1260px); min-height: 393px; grid-template-columns: 1fr 1fr; align-items: center; gap: 30px; }
+.heroCopy { position: relative; z-index: 2; max-width: 530px; padding-block: 0 40px; }
 .eyebrow { display: inline-flex; min-height: 25px; align-items: center; padding: 3px 14px; border: 1px solid var(--ocean); border-radius: 999px; color: var(--ocean); font-size: 0.7rem; font-weight: 800; letter-spacing: 0.04em; line-height: 1; text-decoration: none; text-transform: uppercase; }
-.schoolName { margin: 14px 0 5px; color: var(--ocean); font-size: 0.78rem; font-weight: 800; letter-spacing: 0.035em; text-transform: uppercase; }
+.schoolName { margin: 0 0 10px; color: var(--ocean); font-size: 0.78rem; font-weight: 800; letter-spacing: 0.035em; text-transform: uppercase; }
 .hero h1 { max-width: 570px; margin: 0; color: var(--navy); font-size: 3.6rem; font-weight: 850; line-height: 1.04; }
 .hero h1 span { color: var(--ocean); }
-.heroDescription { max-width: 470px; margin: 17px 0 20px; font-size: 0.98rem; line-height: 1.58; }
+.heroDescription { max-width: 470px; margin: 14px 0 14px; font-size: 0.98rem; line-height: 1.58; }
 .primaryLink,.inlineLink { display: inline-flex; min-height: 42px; align-items: center; justify-content: center; gap: 10px; border: 0; border-radius: 999px; background: var(--ocean); color: var(--white); cursor: pointer; font: inherit; font-size: 0.82rem; font-weight: 800; padding: 0 18px; text-decoration: none; transition: background-color 300ms cubic-bezier(0.2,0.8,0.2,1), transform 300ms cubic-bezier(0.2,0.8,0.2,1), box-shadow 300ms cubic-bezier(0.2,0.8,0.2,1), filter 300ms cubic-bezier(0.2,0.8,0.2,1), text-shadow 300ms cubic-bezier(0.2,0.8,0.2,1); }
 .primaryLink svg,.inlineLink svg,.textLink svg { width: 16px; height: 16px; transition: transform 300ms cubic-bezier(0.2,0.8,0.2,1); }
 .primaryLink:focus-visible,.inlineLink:focus-visible,.textLink:focus-visible,.cardImage:focus-visible,.dialogClose:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
-.heroVisual { position: relative; min-height: 420px; align-self: stretch; }
+.heroVisual { position: relative; min-height: 393px; align-self: stretch; }
 .heroHalo,.heroHaloBack { position: absolute; top: 50%; left: 50%; width: min(78%, 390px); aspect-ratio: 1; border-radius: 50%; transform: translate(-50%,-50%); }
 .heroHalo { background: var(--cyan); opacity: 0.82; }
 .heroHaloBack { left: 60%; width: min(70%, 350px); background: var(--olive); opacity: 0.58; transform: translate(-50%,-50%) rotate(-12deg) scaleX(1.13); }
@@ -148,6 +148,11 @@ a.eyebrow::after { position: absolute; right: 14px; bottom: 4px; left: 14px; hei
 
 @media (max-width: 900px) {
   .shell { width: min(100% - 40px,720px); }
+  .hero,.heroInner { min-height: 460px; }
+  .heroInner { width: min(100% - 40px,720px); }
+  .heroCopy { padding-block: 24px; }
+  .schoolName { margin: 14px 0 5px; }
+  .heroDescription { margin: 17px 0 20px; }
   .hero h1 { font-size: 3.1rem; }
   .heroInner { gap: 12px; }
   .heroVisual { min-height: 390px; }
@@ -159,6 +164,7 @@ a.eyebrow::after { position: absolute; right: 14px; bottom: 4px; left: 14px; hei
 
 @media (max-width: 680px) {
   .shell { width: min(100% - 32px,520px); }
+  .heroInner { width: min(100% - 32px,520px); }
   .hero { min-height: 0; }
   .heroInner { min-height: 0; grid-template-columns: 1fr; gap: 0; padding-top: 28px; }
   .heroCopy { padding-block: 0; }

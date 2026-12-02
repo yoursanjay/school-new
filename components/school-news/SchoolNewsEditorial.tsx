@@ -189,7 +189,6 @@ export default function SchoolNewsEditorial() {
         <span className={`${styles.heroOrb} ${styles.heroOrbTwo}`} aria-hidden="true" />
         <div className={`${styles.shell} ${styles.heroInner}`}>
           <div className={styles.heroCopy} data-reveal>
-            <Link href="/contact-us" className={styles.eyebrow}>Reach Us</Link>
             <p className={styles.schoolName}>Sri Aurobindo Mira Universal School</p>
             <h1>Committed to Excellence in <span>Education.</span></h1>
             <p className={styles.heroDescription}>
