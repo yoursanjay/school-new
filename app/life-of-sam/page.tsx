@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Navbar from "@/components/Navbar";
-import HomeFooter from "@/components/HomeFooter";
 import LifeOfSamClient from "@/components/life-of-sam/LifeOfSamClient";
 
 export const metadata: Metadata = {
@@ -13,10 +12,15 @@ export default function LifeOfSamPage() {
   return (
     <>
       <Navbar />
-      <main id="life-of-sam-main" className="w-full overflow-x-clip">
-        <LifeOfSamClient />
-      </main>
-      <HomeFooter />
+      <LifeOfSamClient
+        replaceHeroWithImage
+        useSiteWideChrome
+        showCrossDisciplinarySection={false}
+        showCreativeMindsSection
+        showSchoolActivitiesSection={false}
+        showHighlightsSection={false}
+        showcaseGallery
+      />
     </>
   );
 }

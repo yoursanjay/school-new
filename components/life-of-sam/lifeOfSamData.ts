@@ -1,133 +1,411 @@
-export interface DocumentaryChapter {
+export interface HighlightCard {
   id: string;
-  timeOfDay: string;
-  chapterNum: string;
-  heading: string;
-  lead: string;
-  body: string;
-  primaryImage: string;
-  primaryAlt: string;
-  secondaryImage?: string;
-  secondaryAlt?: string;
+  title: string;
+  description: string;
+  image: string;
+  alt: string;
+  variant: "ice" | "sky" | "gold" | "olive";
 }
 
-export const DAY_IN_LIFE_CHAPTERS = {
-  morning: {
-    id: "day-01-morning",
-    timeOfDay: "08:15 AM · ARRIVAL",
-    chapterNum: "01",
-    heading: "EVERY DAY BEGINS WITH POSSIBILITIES.",
-    lead:
-      "Morning sunlight streams through the campus gate as buses pull in, backpacks swing onto shoulders, and friends call out to one another across the courtyard. A new day begins.",
-    primaryImage: "/img/about/campus-entrance.webp",
-    primaryAlt: "Sri Aurobindo Mira Universal School campus entrance bathed in morning light",
-    busImage: "/img/transport/bus-hero.jpg",
-    busAlt: "SAM Universe school bus arriving at the campus gate",
-  },
+export interface FeatureItem {
+  id: string;
+  title: string;
+  description: string;
+  iconName: "book" | "users" | "compass" | "sparkles";
+}
 
-  classrooms: {
-    id: "day-02-classrooms",
-    timeOfDay: "09:30 AM · DISCOVERY",
-    chapterNum: "02",
-    heading: "INSIDE OUR CLASSROOMS",
-    lead:
-      "Thoughtful educators, open books, and curious questions turn everyday lessons into shared moments of real understanding.",
-    body:
-      "From foundational reading circles to collaborative discussion, students learn at a human pace—guided to ask why, listen carefully, and think independently. Every classroom is a stage for ideas.",
-    primaryImage: "/img/about/special-beyond-classroom.webp",
-    primaryAlt: "Teachers and students engaged in hands-on interactive classroom learning at SAM Universe",
-    secondaryImage: "/img/about/letter-reading.webp",
-    secondaryAlt: "Students reading books together in a bright, well-lit SAM classroom",
-  },
+export interface ActivitySlide {
+  id: string;
+  title: string;
+  subtitle: string;
+  image: string;
+  alt: string;
+  ringVariant: "ocean" | "cyan" | "gold" | "olive";
+}
 
-  friendships: {
-    id: "day-03-friendships",
-    timeOfDay: "11:15 AM · TOGETHER",
-    chapterNum: "03",
-    heading: "FRIENDSHIPS & CONNECTIONS",
-    lead:
-      "The quiet magic of school life lives in shared laughter, group projects, and teammates who encourage each other without being asked.",
-    body:
-      "Across grades and houses, students build lasting bonds—working side by side, cheering one another on, and growing in empathy every single day.",
-    primaryImage: "/img/s6.JPG",
-    primaryAlt: "SAM Universe School students smiling and spending time together on campus",
-    secondaryImage: "/img/s2.JPG",
-    secondaryAlt: "Students sharing a moment of teamwork and joy during campus activities",
-  },
+export interface FaqItem {
+  id: string;
+  question: string;
+  answer: string;
+}
 
-  beyond: {
-    id: "day-04-beyond",
-    timeOfDay: "01:45 PM · OUTDOORS",
-    chapterNum: "04",
-    heading: "BEYOND THE CLASSROOM",
-    lead:
-      "Open skies, track lanes, archery ranges, and leafy trails invite students to move, explore, and build genuine resilience.",
-    body:
-      "Physical vitality and outdoor curiosity balance academic focus—giving every learner space to run, aim, and discover real confidence through motion.",
-    primaryImage: "/img/s1.jpg",
-    primaryAlt: "SAM Universe students participating in outdoor sports and playground athletics",
-    secondaryImage: "/img/about/letter-archery.webp",
-    secondaryAlt: "Student practising archery in the SAM outdoor range",
-    tertiaryImage: "/img/about/letter-trekking.webp",
-    tertiaryAlt: "SAM students exploring nature on an outdoor trekking excursion",
-  },
+export const LIFE_OF_SAM_NAV = [
+  { label: "Home", href: "/" },
+  { label: "About Us", href: "/about-us" },
+  { label: "Academics", href: "/garden#academics" },
+  { label: "Admissions", href: "/garden#admissions" },
+  { label: "Campus Life", href: "/life-of-sam", active: true },
+  { label: "Contact", href: "/contact-us" },
+];
 
-  talent: {
-    id: "day-05-talent",
-    timeOfDay: "03:00 PM · EXPRESSION",
-    chapterNum: "05",
-    heading: "DISCOVER YOUR TALENT",
-    lead:
-      "Paintbrushes, stage rhythms, science instruments, and quiet imagination come alive as students explore what truly moves them.",
-    body:
-      "Whether sketching in the art studio, rehearsing on stage, or testing ideas in the science and technology lab—every student finds their voice and their medium.",
-    artImage: "/img/about/letter-art-studio.webp",
-    artAlt: "SAM Universe students painting and creating together in the art studio",
-    danceImage: "/img/about/letter-dance.webp",
-    danceAlt: "Students performing classical and contemporary dance on the SAM campus stage",
-    labImage: "/img/about/letter-tech-lab.webp",
-    labAlt: "Students conducting experiments in the SAM Universe science and technology lab",
+export const HERO_CONTENT = {
+  eyebrow: "SRI AUROBINDO MIRA UNIVERSAL SCHOOL",
+  heading: "Where Curious Minds Grow Into Confident Futures",
+  description:
+    "Discover everyday student life at SAM Universe—where thoughtful classroom inquiry, creative expression, outdoor sports, and warm friendships come together in a nurturing learning community.",
+  primaryCta: { label: "Explore Our School", href: "/about-us" },
+  secondaryCta: { label: "View School Gallery", href: "#school-gallery" },
+  mainPhoto: {
+    src: "/img/about/special-holistic.webp",
+    alt: "SAM Universe students raising hands enthusiastically in an interactive classroom",
   },
+  secondaryPhoto: {
+    src: "/img/about/letter-reading.webp",
+    alt: "SAM Universe students reading books together outdoors on campus",
+  },
+};
 
-  moments: {
-    id: "day-06-moments",
-    timeOfDay: "04:10 PM · MEMORIES",
-    chapterNum: "06",
-    heading: "MOMENTS TO REMEMBER",
-    lead:
-      "Morning assemblies, seasonal celebrations, botany walks, and everyday smiles—woven into a year of shared memories that last long after school ends.",
-    gallery: [
-      {
-        src: "/img/UNI - Photos/Christmas photots_/FRS09234.JPG",
-        alt: "SAM Universe students celebrating together during a school gathering",
-        caption: "Campus celebrations & shared joy",
-      },
-      {
-        src: "/img/about/letter-botany.webp",
-        alt: "Students exploring plants and nature in the SAM school garden",
-        caption: "Botany walks & outdoor curiosity",
-      },
-      {
-        src: "/img/UNI - Photos/Christmas photots_/FRS09240.JPG",
-        alt: "Students participating in a joyful SAM school assembly",
-        caption: "Assemblies & stage moments",
-      },
-      {
-        src: "/img/UNI - Photos/Christmas photots_/FRS09250.JPG",
-        alt: "Smiling SAM classmates together at the end of a school celebration",
-        caption: "Everyday friendships that last",
-      },
-    ],
+export const HIGHLIGHT_CARDS: HighlightCard[] = [
+  {
+    id: "academic",
+    title: "Academic Excellence",
+    description:
+      "Interactive classrooms where students ask thoughtful questions, collaborate, and build lasting conceptual clarity.",
+    image: "/img/about/special-holistic.webp",
+    alt: "Students participating actively in a SAM classroom lesson",
+    variant: "ice",
   },
+  {
+    id: "creative",
+    title: "Creative Learning",
+    description:
+      "Studio arts, music, and stage expression that encourage every learner to imagine freely and create with confidence.",
+    image: "/img/about/special-creative-arts.webp",
+    alt: "Students painting and smiling in the SAM fine arts studio",
+    variant: "sky",
+  },
+  {
+    id: "sports",
+    title: "Sports & Activities",
+    description:
+      "Outdoor athletics, archery, equestrian training, and team games that build stamina, focus, and sportsmanship.",
+    image: "/img/about/special-beyond-classroom.webp",
+    alt: "Students practising outdoor archery on the SAM campus lawn",
+    variant: "gold",
+  },
+  {
+    id: "holistic",
+    title: "Holistic Development",
+    description:
+      "An inclusive, encouraging environment where empathy, curiosity, and personal growth matter every single day.",
+    image: "/img/about/special-every-child.webp",
+    alt: "SAM Universe students smiling together outdoors",
+    variant: "olive",
+  },
+];
 
-  finale: {
-    id: "day-07-finale",
-    timeOfDay: "04:45 PM · HOMEWARD",
-    chapterNum: "07",
-    heading: "THIS IS LIFE AT SAM.",
-    lead:
-      "A place where mornings feel hopeful, afternoons spark discovery, and every student goes home a little wiser and more confident than they were yesterday.",
-    primaryImage: "/img/about/letter-campus-aerial.webp",
-    primaryAlt: "Aerial view of the Sri Aurobindo Mira Universal School campus at golden hour",
+export const SCHOOL_FEATURES_SECTION = {
+  eyebrow: "WHY LIFE AT SAM",
+  heading: "A Balanced Rhythm of Learning, Care & Discovery",
+  intro:
+    "Every day on campus is thoughtfully shaped to balance academic depth with creativity, physical vitality, and emotional well-being.",
+  description:
+    "From morning arrival to afternoon clubs, supportive educators guide learners at a human pace—helping each child feel seen, encouraged, and inspired.",
+  cta: { label: "Explore More", href: "/about-us" },
+  cards: [
+    {
+      id: "quality-education",
+      title: "Quality Education",
+      description:
+        "Inquiry-driven lessons and interactive smart classrooms designed for deep, joyful understanding.",
+      iconName: "book",
+    },
+    {
+      id: "experienced-faculty",
+      title: "Experienced Faculty",
+      description:
+        "Dedicated educators who mentor with patience, warmth, and attention to every student's potential.",
+      iconName: "users",
+    },
+    {
+      id: "student-development",
+      title: "Student Development",
+      description:
+        "Teamwork, leadership, and empathy nurtured through houses, assemblies, and shared projects.",
+      iconName: "compass",
+    },
+    {
+      id: "modern-environment",
+      title: "Modern Learning Environment",
+      description:
+        "Bright classrooms, science labs, creative studios, and green outdoor spaces across campus.",
+      iconName: "sparkles",
+    },
+  ] as FeatureItem[],
+};
+
+export const CROSS_DISCIPLINARY_SECTION = {
+  eyebrow: "CROSS-DISCIPLINARY LEARNING",
+  heading: "Learning That Connects Ideas, Hands & Heart",
+  description:
+    "At Sri Aurobindo Mira Universal School, learning moves naturally between books, laboratories, art studios, and open-air spaces—so curiosity never stops at the classroom door.",
+  collage: [
+    {
+      src: "/img/about/letter-art-studio.webp",
+      alt: "Students painting in the SAM Universe art studio",
+    },
+    {
+      src: "/img/about/letter-tech-lab.webp",
+      alt: "Students conducting experiments in the science and technology lab",
+    },
+    {
+      src: "/img/about/letter-botany.webp",
+      alt: "Students exploring plants during a botany walk in the school garden",
+    },
+    {
+      src: "/img/about/letter-dance.webp",
+      alt: "Students performing dance on the SAM campus stage",
+    },
+  ],
+  pillars: [
+    {
+      title: "Inquiry-Based Classrooms",
+      text: "Guided discussions and collaborative reading circles that spark independent thinking.",
+    },
+    {
+      title: "Science & Technology Discovery",
+      text: "Hands-on experimentation in dedicated labs where students test ideas firsthand.",
+    },
+    {
+      title: "Creative Arts & Stage Expression",
+      text: "Painting, music, and dance woven into everyday school life.",
+    },
+    {
+      title: "Nature & Outdoor Exploration",
+      text: "Botany walks, open lawns, and excursions that connect learning with the living world.",
+    },
+  ],
+  cta: { label: "Explore More", href: "/why-sam-universe" },
+};
+
+export interface CourseOfferingSlide {
+  id: string;
+  title: string;
+  image: string;
+  alt: string;
+  ringColor: string;
+  blobShape: string;
+}
+
+export const ACTIVITY_CAROUSEL: ActivitySlide[] = [
+  {
+    id: "academic-activities",
+    title: "Academic Activities",
+    subtitle: "Collaborative reading & inquiry",
+    image: "/img/about/letter-reading.webp",
+    alt: "Students reading together in a collaborative circle",
+    ringVariant: "ocean",
   },
-} as const;
+  {
+    id: "arts-culture",
+    title: "Arts & Culture",
+    subtitle: "Fine arts, dance & expression",
+    image: "/img/about/letter-art-studio.webp",
+    alt: "Students creating artwork in the fine arts studio",
+    ringVariant: "gold",
+  },
+  {
+    id: "sports",
+    title: "Sports",
+    subtitle: "Athletics, archery & equestrian",
+    image: "/img/about/letter-archery.webp",
+    alt: "Student practising archery outdoors",
+    ringVariant: "olive",
+  },
+  {
+    id: "science-tech",
+    title: "Science & Technology",
+    subtitle: "Hands-on lab exploration",
+    image: "/img/about/letter-tech-lab.webp",
+    alt: "Students working in the science and technology lab",
+    ringVariant: "cyan",
+  },
+  {
+    id: "celebrations",
+    title: "Celebrations",
+    subtitle: "Assemblies & shared joy",
+    image: "/img/UNI - Photos/Christmas photots_/FRS09234.JPG",
+    alt: "Students celebrating together at a campus gathering",
+    ringVariant: "gold",
+  },
+];
+
+export const COURSE_OFFERINGS: CourseOfferingSlide[] = [
+  {
+    id: "melody-makers",
+    title: "Melody Makers",
+    image: "/img/UNI - Photos/Christmas photots_/FRS09240.JPG",
+    alt: "SAM students singing and performing on stage",
+    ringColor: "#20709C",
+    blobShape: "58% 42% 62% 38% / 44% 56% 44% 56%",
+  },
+  {
+    id: "tiny-dancers",
+    title: "Tiny Dancers",
+    image: "/img/about/letter-dance.webp",
+    alt: "SAM students performing dance on campus",
+    ringColor: "#2EB0D7",
+    blobShape: "42% 58% 48% 52% / 58% 42% 58% 42%",
+  },
+  {
+    id: "science-explorers",
+    title: "Science Explorers",
+    image: "/img/about/letter-botany.webp",
+    alt: "SAM students exploring botany and science outdoors",
+    ringColor: "#57752E",
+    blobShape: "64% 36% 45% 55% / 48% 60% 40% 52%",
+  },
+  {
+    id: "math-wizard",
+    title: "Math Wizard",
+    image: "/img/about/special-holistic.webp",
+    alt: "SAM students raising hands in an interactive classroom",
+    ringColor: "#95D3E8",
+    blobShape: "48% 52% 60% 40% / 55% 40% 60% 45%",
+  },
+  {
+    id: "little-chefs",
+    title: "Little Chefs",
+    image: "/img/about/special-every-child.webp",
+    alt: "SAM students enjoying hands-on creative activities",
+    ringColor: "#C3C431",
+    blobShape: "54% 46% 38% 62% / 46% 58% 42% 54%",
+  },
+  {
+    id: "it-support",
+    title: "IT Support",
+    image: "/img/about/letter-tech-lab.webp",
+    alt: "SAM students learning technology in the computer lab",
+    ringColor: "#1C2D43",
+    blobShape: "60% 40% 54% 46% / 42% 55% 45% 58%",
+  },
+];
+
+export const GALLERY_SECTION = {
+  eyebrow: "CAMPUS GALLERY",
+  heading: "Our School: A Journey of Learning and Growth",
+  viewMoreHref: "/garden#gallery",
+  featured: {
+    src: "/img/about/campus-entrance.webp",
+    alt: "Sri Aurobindo Mira Universal School campus entrance in morning sunlight",
+    caption: "Campus Entrance",
+  },
+  items: [
+    {
+      src: "/img/s1.jpg",
+      alt: "Students participating in outdoor sports and playground athletics",
+      caption: "Outdoor Athletics",
+    },
+    {
+      src: "/img/s6.JPG",
+      alt: "SAM Universe students smiling together on campus",
+      caption: "Campus Friendships",
+    },
+    {
+      src: "/img/about/letter-equestrian.webp",
+      alt: "Student riding in protective gear at the campus equestrian arena",
+      caption: "Equestrian Training",
+    },
+    {
+      src: "/img/s2.JPG",
+      alt: "Students sharing teamwork and joy during campus activities",
+      caption: "Team Spirit",
+    },
+    {
+      src: "/img/about/letter-campus-aerial.webp",
+      alt: "Aerial view of the Sri Aurobindo Mira Universal School campus",
+      caption: "Our Green Campus",
+    },
+  ],
+};
+
+export const FAQ_SECTION = {
+  eyebrow: "GET TO KNOW US",
+  heading: "Get to Know Our School",
+  intro:
+    "Clear answers about everyday student life, learning opportunities, and how we support every child at Sri Aurobindo Mira Universal School.",
+  photo: {
+    src: "/img/about/special-educators.webp",
+    alt: "Dedicated SAM Universe educators smiling together on campus",
+  },
+  items: [
+    {
+      id: "unique",
+      question: "What makes our school unique?",
+      answer:
+        "Sri Aurobindo Mira Universal School blends strong foundational academics with creative arts, outdoor sports, and value-based mentorship—ensuring every child learns in an encouraging, unhurried, and supportive environment.",
+    },
+    {
+      id: "opportunities",
+      question: "What learning opportunities are available?",
+      answer:
+        "Students experience interactive smart-board classrooms, collaborative reading circles, hands-on science and technology labs, botany walks, and cross-disciplinary projects that connect ideas to the real world.",
+    },
+    {
+      id: "extracurricular",
+      question: "What extracurricular activities are offered?",
+      answer:
+        "Beyond academics, students participate in fine arts, classical and contemporary dance, athletics, archery, equestrian training, outdoor trekking, and vibrant campus assemblies and celebrations.",
+    },
+    {
+      id: "development",
+      question: "How does the school support student development?",
+      answer:
+        "Experienced educators partner closely with learners across houses and classrooms to nurture curiosity, empathy, teamwork, and self-confidence—helping every student grow both academically and personally.",
+    },
+  ] as FaqItem[],
+};
+
+export const CONTACT_CTA_SECTION = {
+  eyebrow: "STAY CONNECTED WITH SAM",
+  heading: "Plan a Visit or Connect With Our Admissions Team",
+  description:
+    "Have questions about student life, campus facilities, or admissions? Reach out directly to our school office or write to us.",
+  photo: {
+    src: "/img/about/letter-trekking.webp",
+    alt: "SAM Universe students smiling during an outdoor learning excursion",
+  },
+};
+
+export const FOOTER_CONTENT = {
+  schoolName: "Sri Aurobindo Mira Universal School",
+  description:
+    "Nurturing curious minds and confident futures through thoughtful academics, creative arts, outdoor sports, and value-based mentorship in Madurai.",
+  phone: "+91 90470 77677",
+  phoneHref: "tel:+919047077677",
+  email: "universal@sriaurobindomira.org",
+  emailHref: "mailto:universal@sriaurobindomira.org",
+  address: "Melakkal Main Road, Keelamathur, Madurai - 625 019.",
+  addressHref: "https://maps.google.com/?q=School+Melakkal+Main+Road+Keelamathur+Madurai+625+019",
+  quickLinks: [
+    { label: "Home", href: "/" },
+    { label: "About Us", href: "/about-us" },
+    { label: "Academics", href: "/garden#academics" },
+    { label: "Leadership Team", href: "/leadership-team" },
+    { label: "School News", href: "/school-news" },
+  ],
+  campusLinks: [
+    { label: "Why Sam Universe", href: "/why-sam-universe" },
+    { label: "Our Journey", href: "/our-journey" },
+    { label: "Admissions", href: "/garden#admissions" },
+    { label: "Sports", href: "/sports" },
+    { label: "Transport", href: "/transport" },
+    { label: "Contact Us", href: "/contact-us" },
+  ],
+  recentHighlights: [
+    {
+      title: "Interactive Classroom Inquiry & Reading",
+      meta: "Campus Life · Academics",
+      image: "/img/about/special-holistic.webp",
+      alt: "Students engaging in an interactive classroom lesson at SAM Universe",
+      href: "/about-us",
+    },
+    {
+      title: "Archery, Athletics & Outdoor Discovery",
+      meta: "Campus Life · Sports",
+      image: "/img/about/letter-archery.webp",
+      alt: "Student practising archery outdoors at SAM Universe School",
+      href: "/sports",
+    },
+  ],
+};

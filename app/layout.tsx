@@ -39,6 +39,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
+      data-scroll-behavior="smooth"
       className={`${plusJakartaSans.variable} ${geistMono.variable} antialiased scroll-smooth`}
     >
       <body className="bg-[#fbf9f5] text-slate-800 m-0 p-0 selection:bg-[#c99738] selection:text-[#0c1b33]">

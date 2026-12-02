@@ -28,7 +28,7 @@ function matte(color: number, roughness = 0.45, metalness = 0.08) {
 function buildEyes(scale = 1) {
   const g = new THREE.Group();
   const white = matte(0xffffff, 0.25);
-  const dark = matte(0x0b162c, 0.2);
+  const dark = matte(0x1c2d43, 0.2);
 
   [-0.12 * scale, 0.12 * scale].forEach((x) => {
     const e = new THREE.Mesh(new THREE.SphereGeometry(0.095 * scale, 14, 14), white);
@@ -45,10 +45,10 @@ function buildEyes(scale = 1) {
 /** Walking 3D Student Character (animated legs & arms driven by scroll) */
 function buildWalkingStudent() {
   const root = new THREE.Group();
-  const skin = matte(0xf2bf96, 0.54);
-  const shirt = matte(0xfaf7f0, 0.52);
-  const blazer = matte(0x162b4d, 0.48);
-  const pack = matte(0xf4843f, 0.44);
+  const skin = matte(0xeaf5f8, 0.54);
+  const shirt = matte(0xffffff, 0.52);
+  const blazer = matte(0x1c2d43, 0.48);
+  const pack = matte(0xc3c431, 0.44);
 
   const head = new THREE.Mesh(new THREE.SphereGeometry(0.27, 20, 20), skin);
   head.position.y = 0.72;
@@ -56,7 +56,7 @@ function buildWalkingStudent() {
 
   const hair = new THREE.Mesh(
     new THREE.SphereGeometry(0.28, 18, 14, 0, Math.PI * 2, 0, Math.PI * 0.54),
-    matte(0x1b1a1d, 0.72)
+    matte(0x1c2d43, 0.72)
   );
   hair.position.y = 0.76;
   root.add(hair);
@@ -110,11 +110,11 @@ function buildWalkingStudent() {
 /** Morning School Bus */
 function buildMorningBus() {
   const g = new THREE.Group();
-  const body = new THREE.Mesh(new THREE.BoxGeometry(2.2, 0.96, 1.05), matte(0xf6c324, 0.35, 0.12));
+  const body = new THREE.Mesh(new THREE.BoxGeometry(2.2, 0.96, 1.05), matte(0xc3c431, 0.35, 0.12));
   body.position.y = 0.22;
-  const stripe = new THREE.Mesh(new THREE.BoxGeometry(2.24, 0.14, 1.07), matte(0x0b162c, 0.45));
+  const stripe = new THREE.Mesh(new THREE.BoxGeometry(2.24, 0.14, 1.07), matte(0x1c2d43, 0.45));
   stripe.position.y = 0.1;
-  const glass = new THREE.Mesh(new THREE.BoxGeometry(1.9, 0.34, 1.07), matte(0x183052, 0.2, 0.4));
+  const glass = new THREE.Mesh(new THREE.BoxGeometry(1.9, 0.34, 1.07), matte(0x20709c, 0.2, 0.4));
   glass.position.y = 0.44;
   g.add(body, stripe, glass);
 
@@ -124,7 +124,7 @@ function buildMorningBus() {
     [0.7, 0.54],
     [0.7, -0.54],
   ].forEach(([x, z]) => {
-    const tire = new THREE.Mesh(new THREE.CylinderGeometry(0.24, 0.24, 0.16, 16), matte(0x161b24, 0.8));
+    const tire = new THREE.Mesh(new THREE.CylinderGeometry(0.24, 0.24, 0.16, 16), matte(0x1c2d43, 0.8));
     tire.rotation.x = Math.PI / 2;
     tire.position.set(x, -0.26, z);
     g.add(tire);
@@ -136,8 +136,8 @@ function buildMorningBus() {
 /** Opening Book (Section 02 Classrooms) */
 function buildOpeningBook() {
   const root = new THREE.Group();
-  const cover = matte(0x6ec1e4, 0.4);
-  const page = matte(0xfaf7f0, 0.78);
+  const cover = matte(0x2eb0d7, 0.4);
+  const page = matte(0xffffff, 0.78);
 
   const left = new THREE.Group();
   const lc = new THREE.Mesh(new THREE.BoxGeometry(0.76, 1.06, 0.08), cover);
@@ -157,11 +157,11 @@ function buildOpeningBook() {
   return { root, left, right };
 }
 
-/** Sports Ball & Mint Ring (Section 04 Beyond the Classroom) */
+/** Sports Ball & Olive Ring (Section 04 Beyond the Classroom) */
 function buildSportsObject() {
   const g = new THREE.Group();
-  const ball = new THREE.Mesh(new THREE.IcosahedronGeometry(0.45, 1), matte(0xf4843f, 0.42));
-  const ring = new THREE.Mesh(new THREE.TorusGeometry(0.72, 0.04, 12, 32), matte(0x7ee0b5, 0.35));
+  const ball = new THREE.Mesh(new THREE.IcosahedronGeometry(0.45, 1), matte(0xc3c431, 0.42));
+  const ring = new THREE.Mesh(new THREE.TorusGeometry(0.72, 0.04, 12, 32), matte(0x57752e, 0.35));
   ring.rotation.x = 1.1;
   g.add(ball, ring);
   return { g, ball };
@@ -170,8 +170,8 @@ function buildSportsObject() {
 /** Talent Globe & Star (Section 05 Discover Your Talent) */
 function buildTalentGlobe() {
   const g = new THREE.Group();
-  const sphere = new THREE.Mesh(new THREE.SphereGeometry(0.6, 22, 22), matte(0x6ec1e4, 0.36));
-  const orbit = new THREE.Mesh(new THREE.TorusGeometry(0.84, 0.03, 10, 36), matte(0xf4843f, 0.35));
+  const sphere = new THREE.Mesh(new THREE.SphereGeometry(0.6, 22, 22), matte(0x20709c, 0.36));
+  const orbit = new THREE.Mesh(new THREE.TorusGeometry(0.84, 0.03, 10, 36), matte(0xc3c431, 0.35));
   orbit.rotation.y = 0.6;
   g.add(sphere, orbit);
   return g;
@@ -215,12 +215,12 @@ export default function LifeOfSam3DStage({
     );
     camera.position.set(0, 0, 12);
 
-    scene.add(new THREE.HemisphereLight(0xfaf7f0, 0x0b162c, 1.15));
-    const sunKey = new THREE.DirectionalLight(0xffe9cc, 1.9);
+    scene.add(new THREE.HemisphereLight(0xffffff, 0x1c2d43, 1.15));
+    const sunKey = new THREE.DirectionalLight(0xffffff, 1.85);
     sunKey.position.set(7, 9, 8);
     scene.add(sunKey);
 
-    const skyRim = new THREE.DirectionalLight(0x6ec1e4, 0.95);
+    const skyRim = new THREE.DirectionalLight(0x95d3e8, 0.95);
     skyRim.position.set(-7, -2, 5);
     scene.add(skyRim);
 
