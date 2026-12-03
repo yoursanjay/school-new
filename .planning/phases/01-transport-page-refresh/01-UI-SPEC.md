@@ -17,9 +17,12 @@ created: "2026-12-02"
 - Reproduce the supplied narrow mobile reference while retaining Sri Aurobindo Mira Universal School identity. Use the existing school logo and school name in the hero identity lockup; keep the existing responsive navbar rendered once by `app/transport/page.tsx`. Do not recreate or modify it.
 - Page order: hero → exactly four service cards → safety feature → smooth-ride section → exactly three guideline cards → parent testimonial → closing CTA. The root layout supplies the existing Life of SAM footer; do not duplicate or modify it.
 - The hero is a light, airy composition with pale-blue organic shapes. At desktop, put its text/identity left and the existing bus photograph right; on narrow screens, put all hero text and actions before the image.
-- Use a centered, readable content column. On desktop, safety and smooth-ride sections use two columns; at tablet widths adapt grids without squeezing copy; on mobile stack all columns and cards in source order. No horizontal overflow at 320px.
+- Use a centered, readable content column. The safety feature uses two columns on desktop. The smooth-ride section uses a centered heading, route illustration, and three compact highlights; stack its highlights on mobile. At tablet widths adapt grids without squeezing copy. No horizontal overflow at 320px.
 - Use existing school images first: `/img/transport/bus-hero.jpg` for the hero and `/img/transport/students-uniform.jpg` as the safety image. Preserve natural photo colors. Do not add imagery unless those local assets are unsuitable.
 - The route illustration is explanatory artwork only: a bus, generic location pins, and a school symbol. Do not label or depict actual stops, times, or a confirmed live route. No service card may assert GPS availability; keep its card visibly labeled **pending verification**.
+- The smooth-ride section follows the latest supplied visual reference: a warm, playful centered composition with the route illustration as its focal point and three route-planning highlights below it. Use only existing local SVG artwork and palette colors; do not add mascots or route claims.
+- The safety feature follows the latest supplied visual reference: a horizontal banner with the existing student photo on the left and a school-gold content panel on the right, compact safety checks, and a navy CTA. Stack the image and content on mobile.
+- Boarding & Handoff and Transport Guidelines retain their existing copy and counts, styled as soft lavender cards with circular floating icon badges to match the latest supplied reference.
 
 ## Design System
 
@@ -86,8 +89,9 @@ Keep the hero heading responsive and legible at narrow viewport widths; allow na
 | Text | `#1C2D43` | Headings, body copy, and high-contrast foregrounds |
 | Supporting blue | `#2EB0D7` | Small illustrations, route details, and secondary highlights |
 | Supporting light blue | `#95D3E8` | Organic hero shapes, fine borders, and dividers |
-| Supporting olive | `#C3C431` | Restrained decorative detail and visible focus outline where needed |
+| Supporting olive | `#C3C431` | Safety feature content panel, low-opacity smooth-ride background tint, restrained decorative detail, and visible focus outline where needed |
 | Supporting green | `#57752E` | Restrained route/safety illustration detail only |
+| Supporting lavender | `#F3EFFA` | Card surfaces used only for Boarding & Handoff and Transport Guidelines |
 | Destructive | Not applicable | No destructive action exists in this page scope |
 
 Accent reserved for: the hero “Explore Transport” action; the final contact action; text-link emphasis; and small primary icon/highlight details. Do not use accent as a blanket fill for every card or interactive element. White text is reserved for sufficiently dark blue/navy fills; maintain readable contrast on all text and focus indicators. Use no other UI hex colors, gradients, or tinted surfaces except opacity variants of these palette values.
@@ -104,6 +108,7 @@ Accent reserved for: the hero “Explore Transport” action; the final contact 
 | Safety description and points | “Your child's safety is our top priority. We ensure secure and well-managed transportation services.” Show: “Verified Drivers”, “Regular Vehicle Checks”, and “Student Supervision”. Do not add unsupported safety claims. |
 | Smooth-ride heading | “A Smooth Ride Every Day” |
 | Smooth-ride description | “Planned routes and convenient stops ensure a comfortable journey for every student.” Do not invent stops, schedules, or route coverage claims. |
+| Journey highlights | “Planned Routes” — “Confirm current route coverage with the school.”; “Convenient Stops” — “Ask about stop availability in your area.”; “Comfortable Journeys” — “A comfortable journey for every student.” Do not imply that coverage or stops are confirmed. |
 | Guideline cards | “Punctuality” — “Bus services on time.”; “Bus Discipline” — “A safe and orderly ride.”; “Parent Coordination” — “Stay informed always.” Do not add new operating rules. |
 | Testimonial heading and quote | “What Parents Value” and “Our child travels safely and reaches school on time. We truly appreciate the school's transport service.” Use no name, role, school affiliation, or other attribution. |
 | Closing CTA heading | “Every School Day, A Safe Journey” |

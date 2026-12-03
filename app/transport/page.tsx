@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Navbar from "@/components/Navbar";
-import TransportPageContent from "@/components/transport/TransportPageContent";
+import TransportLanding from "@/components/transport/TransportLanding";
 
 export const metadata: Metadata = {
   title: "Transport | Sri Aurobindo Mira Universal School",
@@ -13,7 +13,7 @@ export default function TransportPage() {
     <>
       <Navbar />
       <main>
-        <TransportPageContent />
+        <TransportLanding />
       </main>
     </>
   );
