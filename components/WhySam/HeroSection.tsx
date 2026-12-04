@@ -3,35 +3,50 @@ import styles from './WhySamUniverse.module.css';
 
 export default function HeroSection() {
   return (
-    <section id="hero" className={styles.hero} aria-labelledby="why-sam-heading">
-      <Image
-        src="/img/photo_2024-06-21_17-07-37.jpg"
-        alt="Aerial view of students gathered on SAM Universe School's athletics field"
-        fill
-        preload
-        sizes="100vw"
-        className={styles.heroImage}
-      />
+    <section
+      id="hero"
+      className={styles.hero}
+      aria-labelledby="why-sam-heading"
+      data-hero
+    >
+      <div className={styles.heroVisual} data-hero-image>
+        <Image
+          src="/img/about/letter-campus-aerial.webp"
+          alt="Aerial view of the Sri Aurobindo Mira Universal School campus and athletics field"
+          fill
+          preload
+          sizes="100vw"
+          className={styles.heroPhoto}
+          data-parallax
+        />
+      </div>
       <div className={styles.heroShade} aria-hidden="true" />
-      <div className={styles.heroSlash} aria-hidden="true" />
-
-      <div className={styles.heroContent}>
-        <div className={`${styles.heroIntro} ${styles.heroCopy}`}>
-          <p className={styles.heroEyebrow}>SRI AUROBINDO MIRA · MADURAI · SINCE 2001</p>
-          <h1 id="why-sam-heading" className={styles.heroTitle}>
-            <span>WHY</span>
-            <span>SAM</span>
-            <span>UNIVERSE<span className={styles.heroQuestion}>?</span></span>
-          </h1>
-          <p className={styles.heroSubhead}>
-            A school for curious minds, confident voices, and many ways to grow.
+      <div className={styles.heroInner}>
+        <div className={styles.heroCopy}>
+          <p className={styles.heroEyebrow} data-hero-item>
+            SRI AUROBINDO MIRA UNIVERSAL SCHOOL
           </p>
-          <a className={styles.heroLink} href="#learning-section">
-            EXPLORE THE EXPERIENCE
+          <h1 id="why-sam-heading" className={styles.heroTitle}>
+            <span data-hero-item>A PLACE TO LEARN.</span>
+            <span data-hero-item>A WORLD TO GROW.</span>
+          </h1>
+          <p className={styles.heroSubhead} data-hero-item>
+            Discover a learning environment where curiosity, creativity,
+            confidence and character grow together.
+          </p>
+          <a
+            className={styles.heroLink}
+            href="#learning-section"
+            data-hero-item
+          >
+            DISCOVER THE EXPERIENCE
             <span aria-hidden="true">↓</span>
           </a>
         </div>
-        <p className={styles.heroIndex} aria-hidden="true">01 <span>/</span> 07</p>
+      </div>
+      <div className={styles.heroFoot} aria-hidden="true">
+        <span>MADURAI · TAMIL NADU</span>
+        <span>01 / 07</span>
       </div>
     </section>
   );

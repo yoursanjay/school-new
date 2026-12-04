@@ -59,11 +59,11 @@ export default function Section03LearningConnects() {
       >
         <path
           d="M-120 740 L 1480 40 L 1540 240 L -60 920 Z"
-          fill="#033F47"
+          fill="#1C2D43"
         />
         <path
           d="M180 -60 L 1560 520 L 1460 720 L 80 120 Z"
-          fill="#02343B"
+          fill="#1C2D43"
           opacity="0.65"
         />
       </svg>
@@ -99,12 +99,12 @@ export default function Section03LearningConnects() {
                 >
                   {/* Outer bright yellow scissor-cut paper border */}
                   <div
-                    className="p-[9px] sm:p-[11px] bg-[#FFE033] shadow-[0_20px_40px_rgba(0,0,0,0.42)]"
+                    className="p-[9px] sm:p-[11px] bg-[#C3C431] shadow-[0_20px_40px_rgba(28,45,67,0.42)]"
                     style={{ clipPath: item.outerClip }}
                   >
                     {/* Monochrome black-and-white photograph inside */}
                     <div
-                      className="relative aspect-[16/10] w-full overflow-hidden bg-[#111315]"
+                      className="relative aspect-[16/10] w-full overflow-hidden bg-[#1C2D43]"
                       style={{ clipPath: item.innerClip }}
                     >
                       <Image
@@ -145,7 +145,7 @@ export default function Section03LearningConnects() {
                 }}
               >
                 <span
-                  className="block font-black uppercase text-xl sm:text-2xl md:text-3xl tracking-wide leading-none text-[#0B0E11]"
+                  className="block font-black uppercase text-xl sm:text-2xl md:text-3xl tracking-wide leading-none text-[#1C2D43]"
                   style={{
                     fontFamily:
                       "var(--font-about-condensed), 'Barlow Condensed', sans-serif",
@@ -159,7 +159,7 @@ export default function Section03LearningConnects() {
               <div className="relative flex flex-wrap items-baseline">
                 <span className={styles.wordClip}>
                   <span
-                    className={`${styles.wordInner} italic font-black uppercase text-white text-[clamp(3.6rem,8.4vw,6.4rem)] leading-[0.86] tracking-[-0.015em] drop-shadow-[0_10px_22px_rgba(0,0,0,0.34)] pr-2`}
+                    className={`${styles.wordInner} italic font-black uppercase text-[#1C2D43] text-[clamp(3.6rem,8.4vw,6.4rem)] leading-[0.86] tracking-[-0.015em] drop-shadow-[0_10px_22px_rgba(28,45,67,0.34)] pr-2`}
                     style={{
                       fontFamily:
                         "var(--font-about-condensed), 'Barlow Condensed', sans-serif",
@@ -171,7 +171,7 @@ export default function Section03LearningConnects() {
                 </span>
 
                 <span
-                  className={`${styles.revealBlock} text-[#FFE033] text-[clamp(2.6rem,5.4vw,4.3rem)] leading-none -ml-4 sm:-ml-8 -rotate-6 drop-shadow-[0_6px_14px_rgba(0,0,0,0.4)] z-10`}
+                  className={`${styles.revealBlock} text-[#20709C] text-[clamp(2.6rem,5.4vw,4.3rem)] leading-none -ml-4 sm:-ml-8 -rotate-6 drop-shadow-[0_6px_14px_rgba(28,45,67,0.4)] z-10`}
                   style={{
                     fontFamily: "var(--font-about-script), Caveat, cursive",
                     transitionDelay: "300ms",
@@ -192,7 +192,7 @@ export default function Section03LearningConnects() {
                 }}
               >
                 <span
-                  className="block font-black uppercase text-2xl sm:text-3xl md:text-4xl tracking-wider leading-none text-[#0B0E11]"
+                  className="block font-black uppercase text-2xl sm:text-3xl md:text-4xl tracking-wider leading-none text-[#1C2D43]"
                   style={{
                     fontFamily:
                       "var(--font-about-condensed), 'Barlow Condensed', sans-serif",
@@ -205,7 +205,7 @@ export default function Section03LearningConnects() {
 
             {/* Supporting content */}
             <h3
-              className={`${styles.revealBlock} mt-7 sm:mt-8 text-xl sm:text-2xl md:text-[28px] font-bold text-[#FFE033] tracking-tight leading-snug`}
+              className={`${styles.revealBlock} mt-7 sm:mt-8 text-xl sm:text-2xl md:text-[28px] font-bold text-[#20709C] tracking-tight leading-snug`}
               style={{ transitionDelay: "420ms" }}
             >
               Where Learning Becomes a Lifelong Experience.
@@ -213,7 +213,7 @@ export default function Section03LearningConnects() {
 
             {/* Description */}
             <p
-              className={`${styles.revealBlock} mt-3 max-w-[56ch] text-base sm:text-[17px] leading-[1.72] text-white/95 font-normal`}
+              className={`${styles.revealBlock} mt-3 max-w-[56ch] text-base sm:text-[17px] leading-[1.72] text-[#1C2D43]/95 font-normal`}
               style={{ transitionDelay: "500ms" }}
             >
               At SAM Universe, students learn through meaningful experiences,
@@ -237,7 +237,7 @@ export default function Section03LearningConnects() {
         >
           <path
             d="M0 58 Q 360 8, 720 48 T 1440 34 L 1440 100 L 0 100 Z"
-            fill="#FFE23D"
+            fill="#C3C431"
           />
         </svg>
       </div>

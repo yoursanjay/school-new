@@ -2,58 +2,57 @@
 
 ## What This Is
 
-The Sri Aurobindo Mira Universal School website presents the school, its campus, student life, academics, and practical information to current and prospective families. This work modernizes only the transport page, using the supplied reference while preserving the existing website identity and shared navigation and footer.
+The Sri Aurobindo Mira Universal School website presents the school, its campus, student life, academics, and practical information to current and prospective families. The active work modernizes the existing leadership page while preserving verified information, the website identity, and shared navigation and footer.
 
 ## Core Value
 
-Help families understand the school's transport services and safety practices through a clear, trustworthy, and polished page.
+Present the school's verified leadership and educators in a clear, polished, and trustworthy experience.
 
 ## Requirements
 
 ### Validated
 
-- ✓ The existing Next.js website has a dedicated `/transport` route and page-specific transport components.
+- ✓ The existing Next.js website has a dedicated `/leadership-team` route and page-specific leadership components.
 - ✓ The website provides shared navigation, a contact route, school imagery, and a Life of SAM footer component.
 
 ### Active
 
-- [ ] Rebuild `/transport` to match the supplied visual reference and school brand.
-- [ ] Present transport services, safety, route-planning illustration, guidelines, parent testimonial, and a working contact call to action.
-- [ ] Preserve the shared navigation and reuse the exact Life of SAM footer without modifying shared components or other routes.
+- [ ] Redesign `/leadership-team` with an editorial hero, consistent leadership presentation, premium image treatment, and polished page rhythm.
+- [ ] Preserve all existing leadership names, designations, biographies, and verified school information; do not invent profiles or claims.
+- [ ] Use existing school imagery; do not present a group photo as an individual leader portrait.
+- [ ] Preserve the shared navigation and Life of SAM footer without modifying shared components or other routes.
 - [ ] Ensure responsive layouts, accessible interactions, reduced-motion support, and no horizontal overflow.
-- [ ] Keep unverified GPS availability visibly conditional rather than stating it as confirmed.
 
 ### Out of Scope
 
-- Changes to any route other than `/transport` — the requested work is explicitly page-scoped.
+- Changes to any route other than `/leadership-team` — the active work is explicitly page-scoped.
 - Changes to the global navbar, shared footer, global styles, or design tokens — existing site-wide behavior and identity must remain intact.
-- Publishing actual transport route names, stops, schedules, or GPS capabilities without school verification — these are factual operational details and must not be invented.
+- Publishing unverified leadership portraits, qualifications, titles, achievements, or other factual claims — these details must not be invented.
 - Backend, API, or dependency changes — the requested page can be implemented with existing project capabilities.
+- The `/transport` refresh remains a later, separate Phase 2.
 
 ## Context
 
 - The project is an existing Next.js application using React, TypeScript, Tailwind CSS, and CSS modules.
-- The route is implemented in `app/transport/page.tsx`; page-specific components and styles are under `components/transport/`.
-- Existing transport imagery is available under `public/img/transport/`; reuse suitable school assets before considering new assets.
-- The transport route currently has its own dark-green visual treatment, which does not match the requested school palette and supplied light-blue reference.
+- The active route is implemented in `app/leadership-team/page.tsx`; page-specific components and styles are under `components/leadership-team/`.
+- The existing route content identifies one leader, Er. M.C. Abilash (Director), and includes an educator group photograph. No named individual portrait asset is present in the current public image inventory.
 - The `/life-of-sam` experience uses a dedicated footer component in `components/life-of-sam/LifeOfSamFooter.tsx`; reuse it unchanged.
-- The requested testimonial copy is supplied by the user. Do not invent attribution or additional parent claims.
 
 ## Constraints
 
-- **Scope**: Limit application-code changes to `/transport` and its necessary page-specific components, styles, or assets.
+- **Scope**: Limit application-code changes to `/leadership-team` and its necessary page-specific components, styles, or assets.
 - **Brand**: Use only the specified school palette for UI elements; preserve natural photo colors.
 - **Compatibility**: Use the existing Next.js, React, TypeScript, styling, routing, and asset conventions.
-- **Accuracy**: Treat GPS tracking as pending verification and avoid inventing routes, timings, or other operational details.
+- **Accuracy**: Preserve existing leadership information and do not invent names, portraits, credentials, or achievements.
 - **Motion and accessibility**: Respect `prefers-reduced-motion`, use semantic HTML, and avoid touch-device hover traps.
 
 ## Key Decisions
 
 | Decision | Rationale | Outcome |
 |----------|-----------|---------|
-| Modernize the existing transport page while closely following the supplied reference | The requested outcome is a focused visual refresh, not a separate website | — Pending |
+| Modernize the existing leadership page while following the supplied design brief | The requested outcome is a focused visual refresh, not a separate website | — In progress |
 | Reuse the Life of SAM footer and existing shared navbar unchanged | Preserves shared site chrome and avoids regressions to other routes | — Pending |
-| Keep GPS availability explicitly conditional until verified | Existing transport content does not confirm GPS tracking | — Pending |
+| Use existing school imagery and retain the monogram when no individual portrait is available | Avoids misidentifying educators or inventing a leader portrait | — In progress |
 | Use the existing project framework and available school assets before adding dependencies or imagery | Minimizes scope and preserves established conventions | — Pending |
 
 ## Evolution

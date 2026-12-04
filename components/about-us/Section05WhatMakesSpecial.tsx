@@ -88,14 +88,14 @@ export default function Section05WhatMakesSpecial({
         <div className="max-w-3xl mb-10 sm:mb-14">
           <h2
             id="section05-heading"
-            className={`${styles.revealBlock} text-3xl sm:text-5xl lg:text-[54px] font-black uppercase tracking-tight text-white leading-[0.98]`}
+            className={`${styles.revealBlock} text-3xl sm:text-5xl lg:text-[54px] font-black uppercase tracking-tight text-[#1C2D43] leading-[0.98]`}
             style={{
               fontFamily:
                 "var(--font-about-condensed), 'Barlow Condensed', sans-serif",
             }}
           >
             WHAT MAKES{" "}
-            <span className="text-[#FFE033]">SAM UNIVERSE</span> SPECIAL?
+            <span className="text-[#20709C]">SAM UNIVERSE</span> SPECIAL?
           </h2>
           <div
             aria-hidden="true"
@@ -106,7 +106,7 @@ export default function Section05WhatMakesSpecial({
         {/* Asymmetric Editorial Spread (No uniform rectangular card grid) */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           {/* LEFT: Interactive Editorial Chapters */}
-          <div className="lg:col-span-6 divide-y divide-white/15 border-y border-white/15">
+          <div className="lg:col-span-6 divide-y divide-[#20709C]/20 border-y border-[#20709C]/20">
             {SPECIAL_PILLARS.map((pillar, index) => {
               const IconComp = pillar.Icon;
               const isSelected = pillar.id === activePillar.id;
@@ -118,16 +118,16 @@ export default function Section05WhatMakesSpecial({
                   onClick={() => onSelectPillar(pillar.id)}
                   onMouseEnter={() => onSelectPillar(pillar.id)}
                   aria-pressed={isSelected}
-                  className={`${styles.revealBlock} group w-full text-left py-5 sm:py-6 px-3 sm:px-5 flex items-start gap-4 sm:gap-5 transition-colors duration-200 cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#FFE033] ${
-                    isSelected ? "bg-white/6" : "hover:bg-white/[0.03]"
+                  className={`${styles.revealBlock} group w-full text-left py-5 sm:py-6 px-3 sm:px-5 flex items-start gap-4 sm:gap-5 transition-colors duration-200 cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#20709C] ${
+                    isSelected ? "bg-[#EAF5F8]" : "hover:bg-[#EAF5F8]"
                   }`}
                   style={{ transitionDelay: `${index * 80}ms` }}
                 >
                   <span
                     className={`mt-0.5 flex h-11 w-11 shrink-0 items-center justify-center rounded-xl transition-all duration-300 ${
                       isSelected
-                        ? "bg-[#FFE033] text-[#0B0E11] scale-105 shadow-[0_8px_20px_rgba(255,224,51,0.35)]"
-                        : "bg-[#087A87]/40 text-[#FFE033] border border-[#FFE033]/30 group-hover:bg-[#FFE033]/20"
+                        ? "bg-[#C3C431] text-[#1C2D43] scale-105 shadow-[0_8px_20px_rgba(195,196,49,0.35)]"
+                        : "bg-[#EAF5F8]/40 text-[#20709C] border border-[#C3C431]/30 group-hover:bg-[#C3C431]/20"
                     }`}
                   >
                     <IconComp className="w-5 h-5" aria-hidden="true" />
@@ -137,7 +137,7 @@ export default function Section05WhatMakesSpecial({
                     <div className="flex items-center justify-between gap-3">
                       <h3
                         className={`text-lg sm:text-xl font-extrabold tracking-tight transition-colors ${
-                          isSelected ? "text-[#FFE033]" : "text-white"
+                          isSelected ? "text-[#20709C]" : "text-[#1C2D43]"
                         }`}
                       >
                         {pillar.title}
@@ -146,12 +146,12 @@ export default function Section05WhatMakesSpecial({
                         aria-hidden="true"
                         className={`h-2 w-2 rounded-full transition-all duration-300 ${
                           isSelected
-                            ? "bg-[#FFE033] scale-125"
-                            : "bg-white/25 group-hover:bg-white/50"
+                            ? "bg-[#C3C431] scale-125"
+                            : "bg-[#20709C]/25 group-hover:bg-[#20709C]/50"
                         }`}
                       />
                     </div>
-                    <p className="mt-1.5 text-sm sm:text-[15px] leading-relaxed text-white/85">
+                    <p className="mt-1.5 text-sm sm:text-[15px] leading-relaxed text-[#1C2D43]/85">
                       {pillar.description}
                     </p>
                   </div>
@@ -172,12 +172,12 @@ export default function Section05WhatMakesSpecial({
               {/* Layered secondary paper-cut print peeking behind top-right */}
               <div
                 aria-hidden="true"
-                className="hidden sm:block absolute -top-5 -right-4 w-[58%] aspect-[16/10] rotate-[4deg] bg-[#FFE033] p-[7px] shadow-[0_18px_36px_rgba(0,0,0,0.4)] opacity-85"
+                className="hidden sm:block absolute -top-5 -right-4 w-[58%] aspect-[16/10] rotate-[4deg] bg-[#C3C431] p-[7px] shadow-[0_18px_36px_rgba(28,45,67,0.4)] opacity-85"
                 style={{
                   clipPath: "polygon(2% 4%, 98% 0%, 96% 96%, 0% 98%)",
                 }}
               >
-                <div className="relative w-full h-full overflow-hidden bg-[#0A0D0F]">
+                <div className="relative w-full h-full overflow-hidden bg-[#EAF5F8]">
                   <Image
                     src="/img/about/special-creative-arts.webp"
                     alt=""
@@ -190,13 +190,13 @@ export default function Section05WhatMakesSpecial({
 
               {/* Active Yellow Paper-Cut Hero Photo Frame */}
               <div
-                className="relative z-10 p-[10px] sm:p-[13px] bg-[#FFE033] shadow-[0_26px_54px_rgba(0,0,0,0.5)] -rotate-[1.5deg] transition-transform duration-500"
+                className="relative z-10 p-[10px] sm:p-[13px] bg-[#C3C431] shadow-[0_26px_54px_rgba(28,45,67,0.5)] -rotate-[1.5deg] transition-transform duration-500"
                 style={{
                   clipPath: "polygon(1% 3%, 99% 0%, 98% 97%, 2% 100%)",
                 }}
               >
                 <div
-                  className="relative aspect-[16/10] w-full overflow-hidden bg-[#0A0D0F]"
+                  className="relative aspect-[16/10] w-full overflow-hidden bg-[#EAF5F8]"
                   style={{
                     clipPath: "polygon(1.5% 2%, 98.5% 1%, 98% 98%, 1% 99%)",
                   }}
@@ -217,12 +217,12 @@ export default function Section05WhatMakesSpecial({
                   ))}
 
                   {/* Bottom editorial caption banner (right-aligned so corner sticker on bottom-left never overlaps text) */}
-                  <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#07191D]/95 via-[#07191D]/72 to-transparent px-4 sm:px-6 pt-12 pb-4 flex items-end justify-end text-right">
+                  <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#EAF5F8]/95 via-[#EAF5F8]/72 to-transparent px-4 sm:px-6 pt-12 pb-4 flex items-end justify-end text-right">
                     <div className="max-w-[78%] sm:max-w-[66%]">
-                      <p className="text-xs font-extrabold uppercase tracking-[0.16em] text-[#FFE033]">
+                      <p className="text-xs font-extrabold uppercase tracking-[0.16em] text-[#20709C]">
                         {activePillar.title}
                       </p>
-                      <p className="text-sm sm:text-base font-semibold text-white">
+                      <p className="text-sm sm:text-base font-semibold text-[#1C2D43]">
                         {activePillar.caption}
                       </p>
                     </div>
@@ -233,7 +233,7 @@ export default function Section05WhatMakesSpecial({
               {/* Small campus entrance corner sticker bottom-left */}
               <div
                 aria-hidden="true"
-                className="hidden sm:block relative z-20 -mt-12 -ml-3 w-40 aspect-[16/10] rotate-[-3deg] bg-white p-[5px] shadow-[0_14px_28px_rgba(0,0,0,0.42)]"
+                className="hidden sm:block relative z-20 -mt-12 -ml-3 w-40 aspect-[16/10] rotate-[-3deg] bg-white p-[5px] shadow-[0_14px_28px_rgba(28,45,67,0.42)]"
               >
                 <div className="relative w-full h-full overflow-hidden">
                   <Image
@@ -250,7 +250,7 @@ export default function Section05WhatMakesSpecial({
         </div>
       </div>
 
-      {/* Smooth stepped transition into shared HomeFooter (#F8F9FA) */}
+      {/* Smooth stepped transition into shared HomeFooter (#EAF5F8) */}
       <div
         className="pointer-events-none absolute -bottom-px left-0 right-0 h-12 sm:h-16 overflow-hidden"
         aria-hidden="true"
@@ -262,7 +262,7 @@ export default function Section05WhatMakesSpecial({
         >
           <path
             d="M0 40 Q 380 80, 760 36 T 1440 44 L 1440 80 L 0 80 Z"
-            fill="#F8F9FA"
+            fill="#EAF5F8"
           />
         </svg>
       </div>

@@ -304,17 +304,17 @@ export default function Section01LearningApproach() {
       >
         <path
           d="M-80 120 Q 320 40, 740 160 T 1520 90 L 1520 340 Q 1080 260, 620 380 T -80 310 Z"
-          fill="#033A42"
+          fill="#95D3E8"
         />
         <path
           d="M-60 660 Q 420 570, 920 680 T 1520 600 L 1520 900 L -60 900 Z"
-          fill="#022E35"
+          fill="#95D3E8"
         />
       </svg>
 
       {/* Subtle ambient teal/yellow radial depth */}
       <div
-        className="pointer-events-none absolute -top-24 left-1/2 -translate-x-1/2 w-[min(92vw,880px)] h-[420px] rounded-full bg-[#14b8c8]/20 blur-[110px]"
+        className="pointer-events-none absolute -top-24 left-1/2 -translate-x-1/2 w-[min(92vw,880px)] h-[420px] rounded-full bg-[#EAF5F8]/20 blur-[110px]"
         aria-hidden="true"
       />
 
@@ -333,7 +333,7 @@ export default function Section01LearningApproach() {
           >
             {/* Row 1: "Our / approach" tucked left of oversized "Focuses" */}
             <div className="flex items-center justify-center gap-2.5 sm:gap-4">
-              <div className="flex flex-col items-end text-right leading-[1.02] text-white/95 font-semibold text-sm sm:text-lg md:text-xl tracking-tight">
+              <div className="flex flex-col items-end text-right leading-[1.02] text-[#1C2D43]/95 font-semibold text-sm sm:text-lg md:text-xl tracking-tight">
                 <span className={styles.wordClip}>
                   <span
                     className={styles.wordInner}
@@ -357,7 +357,7 @@ export default function Section01LearningApproach() {
                 style={{ fontFamily: "var(--font-about-rounded), sans-serif" }}
               >
                 <span
-                  className={`${styles.wordInner} text-[#FFFFFF] font-bold text-[clamp(2.25rem,5.4vw,4.35rem)] leading-[0.94] tracking-[-0.02em] drop-shadow-[0_6px_18px_rgba(0,0,0,0.28)]`}
+                  className={`${styles.wordInner} text-[#1C2D43] font-bold text-[clamp(2.25rem,5.4vw,4.35rem)] leading-[0.94] tracking-[-0.02em] drop-shadow-[0_6px_18px_rgba(28,45,67,0.28)]`}
                   style={{ transitionDelay: "180ms" }}
                 >
                   Focuses
@@ -369,7 +369,7 @@ export default function Section01LearningApproach() {
             <div className="flex items-center justify-center gap-2 sm:gap-3 -mt-1">
               <span className={`${styles.wordClip} self-start mt-1.5 sm:mt-2`}>
                 <span
-                  className={`${styles.wordInner} text-white/95 font-semibold text-sm sm:text-lg md:text-xl tracking-tight`}
+                  className={`${styles.wordInner} text-[#1C2D43]/95 font-semibold text-sm sm:text-lg md:text-xl tracking-tight`}
                   style={{ transitionDelay: "260ms" }}
                 >
                   on
@@ -381,7 +381,7 @@ export default function Section01LearningApproach() {
                 style={{ fontFamily: "var(--font-about-rounded), sans-serif" }}
               >
                 <span
-                  className={`${styles.wordInner} text-[#FFE033] font-bold text-[clamp(2.5rem,6vw,4.7rem)] leading-[0.95] tracking-[-0.02em] drop-shadow-[0_6px_20px_rgba(0,0,0,0.3)]`}
+                  className={`${styles.wordInner} text-[#20709C] font-bold text-[clamp(2.5rem,6vw,4.7rem)] leading-[0.95] tracking-[-0.02em] drop-shadow-[0_6px_20px_rgba(28,45,67,0.3)]`}
                   style={{ transitionDelay: "340ms" }}
                 >
                   learning
@@ -401,14 +401,14 @@ export default function Section01LearningApproach() {
                 >
                   <path
                     d="M32 3V9M11 13L15 17M53 13L49 17M5 32H11M53 32H59"
-                    stroke="#FFE033"
+                    stroke="#C3C431"
                     strokeWidth="2.6"
                     strokeLinecap="round"
                   />
                   <path
                     d="M32 14C21.5 14 13 22.3 13 32.6C13 39.2 16.5 44.8 21.6 48.3C22.9 49.2 23.8 50.6 24 52.2L24.4 56H39.6L40 52.2C40.2 50.6 41.1 49.2 42.4 48.3C47.5 44.8 51 39.2 51 32.6C51 22.3 42.5 14 32 14Z"
-                    fill="#9EEAF0"
-                    stroke="#0B0E11"
+                    fill="#95D3E8"
+                    stroke="#1C2D43"
                     strokeWidth="2.8"
                     strokeLinejoin="round"
                   />
@@ -420,7 +420,7 @@ export default function Section01LearningApproach() {
                   />
                   <path
                     d="M27.5 55V42L24.5 34.5C26.5 33 28.5 36.5 30.2 34.5C31.8 32.8 33.8 36.5 35.5 34.5L36.5 34.5L34.5 42V55"
-                    stroke="#0B0E11"
+                    stroke="#1C2D43"
                     strokeWidth="2.1"
                     strokeLinecap="round"
                     strokeLinejoin="round"
@@ -431,8 +431,8 @@ export default function Section01LearningApproach() {
                     width="16"
                     height="5"
                     rx="2"
-                    fill="#FFE033"
-                    stroke="#0B0E11"
+                    fill="#C3C431"
+                    stroke="#1C2D43"
                     strokeWidth="2.4"
                   />
                   <rect
@@ -441,13 +441,13 @@ export default function Section01LearningApproach() {
                     width="13"
                     height="4.5"
                     rx="2"
-                    fill="#FFE033"
-                    stroke="#0B0E11"
+                    fill="#C3C431"
+                    stroke="#1C2D43"
                     strokeWidth="2.2"
                   />
                   <path
                     d="M28.5 66.5H35.5C35.2 69.5 33.8 71 32 71C30.2 71 28.8 69.5 28.5 66.5Z"
-                    fill="#0B0E11"
+                    fill="#1C2D43"
                   />
                 </svg>
               </div>
@@ -455,14 +455,14 @@ export default function Section01LearningApproach() {
           </div>
 
           <h2
-            className={`${styles.revealBlock} mt-1.5 sm:mt-2 text-base sm:text-xl md:text-2xl font-bold text-[#FFE033] tracking-tight`}
+            className={`${styles.revealBlock} mt-1.5 sm:mt-2 text-base sm:text-xl md:text-2xl font-bold text-[#20709C] tracking-tight`}
             style={{ transitionDelay: "380ms" }}
           >
             Learning Beyond Classrooms
           </h2>
 
           <p
-            className={`${styles.revealBlock} mt-1 max-w-[60ch] text-xs sm:text-sm leading-[1.5] text-white/90 font-normal`}
+            className={`${styles.revealBlock} mt-1 max-w-[60ch] text-xs sm:text-sm leading-[1.5] text-[#1C2D43]/90 font-normal`}
             style={{ transitionDelay: "460ms" }}
           >
             At SAM Universe, we believe education is more than textbooks and
@@ -482,7 +482,7 @@ export default function Section01LearningApproach() {
             className="pointer-events-none absolute -top-5 left-[3%] sm:left-[6%] hidden sm:block"
           >
             <div className={styles.doodleFloat}>
-              <svg viewBox="0 0 60 60" className="w-9 h-9 text-[#FFE033]" fill="none">
+              <svg viewBox="0 0 60 60" className="w-9 h-9 text-[#20709C]" fill="none">
                 <path
                   d="M30 8L33.5 22.5L48 26L33.5 29.5L30 44L26.5 29.5L12 26L26.5 22.5Z"
                   fill="currentColor"
@@ -500,9 +500,9 @@ export default function Section01LearningApproach() {
               <svg viewBox="0 0 72 48" className="w-12 h-9" fill="none">
                 <path
                   d="M8 38C8 22.5 20.5 10 36 10C51.5 10 64 22.5 64 38H8Z"
-                  stroke="#FFE033"
+                  stroke="#C3C431"
                   strokeWidth="2.8"
-                  fill="#033F47"
+                  fill="#1C2D43"
                   fillOpacity="0.65"
                 />
                 <path
@@ -529,20 +529,20 @@ export default function Section01LearningApproach() {
                       <path
                         d="M8 14C20 10 32 13 40 20C48 13 60 10 72 14V54C60 50 48 52 40 58C32 52 20 50 8 54V14Z"
                         fill="#FFFFFF"
-                        stroke="#0B0E11"
+                        stroke="#1C2D43"
                         strokeWidth="3"
                         strokeLinejoin="round"
                       />
-                      <path d="M40 20V58" stroke="#0B0E11" strokeWidth="2.8" />
+                      <path d="M40 20V58" stroke="#1C2D43" strokeWidth="2.8" />
                       <path
                         d="M15 24C23 22 30 23 35 26M15 32C23 30 30 31 35 34M15 40C23 38 30 39 35 42"
-                        stroke="#087A87"
+                        stroke="#20709C"
                         strokeWidth="2.4"
                         strokeLinecap="round"
                       />
                       <path
                         d="M45 26C50 23 57 22 65 24M45 34C50 31 57 30 65 32M45 42C50 39 57 38 65 40"
-                        stroke="#087A87"
+                        stroke="#20709C"
                         strokeWidth="2.4"
                         strokeLinecap="round"
                       />
@@ -555,14 +555,14 @@ export default function Section01LearningApproach() {
                       <path
                         d="M24 12H46M27 12V32L11 66C8.5 71 12.2 77 18 77H52C57.8 77 61.5 71 59 66L43 32V12"
                         fill="#FFFFFF"
-                        stroke="#0B0E11"
+                        stroke="#1C2D43"
                         strokeWidth="3"
                         strokeLinecap="round"
                         strokeLinejoin="round"
                       />
                       <path
                         d="M17 56L13 65C11.4 68.5 14 73 18 73H52C56 73 58.6 68.5 57 65L53 56C47 59 41 53 35 56C29 59 23 54 17 56Z"
-                        fill="#FFE033"
+                        fill="#C3C431"
                       />
                     </svg>
                   </div>
@@ -570,10 +570,10 @@ export default function Section01LearningApproach() {
                   {/* Doodle 3: Pencil */}
                   <div className={`absolute top-[42%] right-[3%] w-[13%] rotate-[-26deg] ${styles.doodleFloat}`}>
                     <svg viewBox="0 0 42 110" className="w-full h-auto drop-shadow-md" fill="none">
-                      <path d="M21 6L33 28H9L21 6Z" fill="#FAD7A0" stroke="#0B0E11" strokeWidth="2.8" />
-                      <path d="M21 6L25 14H17L21 6Z" fill="#0B0E11" />
-                      <rect x="9" y="28" width="24" height="62" fill="#FFE033" stroke="#0B0E11" strokeWidth="2.8" />
-                      <rect x="9" y="90" width="24" height="10" fill="#E53935" stroke="#0B0E11" strokeWidth="2.8" />
+                      <path d="M21 6L33 28H9L21 6Z" fill="#95D3E8" stroke="#1C2D43" strokeWidth="2.8" />
+                      <path d="M21 6L25 14H17L21 6Z" fill="#1C2D43" />
+                      <rect x="9" y="28" width="24" height="62" fill="#C3C431" stroke="#1C2D43" strokeWidth="2.8" />
+                      <rect x="9" y="90" width="24" height="10" fill="#20709C" stroke="#1C2D43" strokeWidth="2.8" />
                     </svg>
                   </div>
                 </div>
@@ -591,7 +591,7 @@ export default function Section01LearningApproach() {
                       height={654}
                       loading="eager"
                       fetchPriority="high"
-                      className="w-[100%] h-auto max-h-full object-contain object-bottom drop-shadow-[0_14px_24px_rgba(0,0,0,0.45)]"
+                      className="w-[100%] h-auto max-h-full object-contain object-bottom drop-shadow-[0_14px_24px_rgba(28,45,67,0.45)]"
                     />
                   </div>
                 </div>
@@ -603,8 +603,8 @@ export default function Section01LearningApproach() {
               {/* RIGHT BOOK STACK & 6 TURNABLE 3D PAPER SHEETS */}
               <div className={styles.bookRightBase}>
                 {/* FINAL REVEALED BASE SPREAD (Visible underneath after Sheet 6 flips!) */}
-                <div className="relative h-full w-full p-2 sm:p-3 flex flex-col justify-between bg-[#FBF9F5]">
-                  <div className="relative flex-1 w-full overflow-hidden rounded-sm border border-[#055E68]/20">
+                <div className="relative h-full w-full p-2 sm:p-3 flex flex-col justify-between bg-[#FFFFFF]">
+                  <div className="relative flex-1 w-full overflow-hidden rounded-sm border border-[#20709C]/20">
                     <Image
                       src={FLIP_SHEETS[FLIP_SHEETS.length - 1].nextPhoto}
                       alt={FLIP_SHEETS[FLIP_SHEETS.length - 1].nextPhotoAlt}
@@ -613,11 +613,11 @@ export default function Section01LearningApproach() {
                       className="object-cover"
                     />
                   </div>
-                  <div className="mt-1.5 sm:mt-2 flex items-center justify-between px-0.5 text-[9px] sm:text-[11px] font-bold uppercase tracking-wider text-[#055E68]">
+                  <div className="mt-1.5 sm:mt-2 flex items-center justify-between px-0.5 text-[9px] sm:text-[11px] font-bold uppercase tracking-wider text-[#20709C]">
                     <span className="truncate">
                       {FLIP_SHEETS[FLIP_SHEETS.length - 1].nextLabel}
                     </span>
-                    <span className="bg-[#FFE033] text-[#111315] px-1.5 py-0.5 rounded text-[8px] sm:text-[10px]">
+                    <span className="bg-[#C3C431] text-[#1C2D43] px-1.5 py-0.5 rounded text-[8px] sm:text-[10px]">
                       FINAL
                     </span>
                   </div>
@@ -637,19 +637,19 @@ export default function Section01LearningApproach() {
                       <div className={styles.flipFaceFront}>
                         {isFirstSheet ? (
                           /* Initial Sheet 0 Front: Preserves classic crisp white folded right sheet aesthetics */
-                          <div className="relative h-full w-full flex flex-col justify-between p-3 sm:p-5 bg-gradient-to-r from-[#E6F1F3] via-[#FFFFFF] to-[#FFFFFF]">
+                          <div className="relative h-full w-full flex flex-col justify-between p-3 sm:p-5 bg-gradient-to-r from-[#EAF5F8] via-[#FFFFFF] to-[#FFFFFF]">
                             <div className="flex items-center justify-between">
-                              <span className="inline-block bg-[#FFE033] text-[#111315] px-2 py-0.5 rounded text-[8px] sm:text-[10px] font-extrabold uppercase tracking-[0.16em]">
+                              <span className="inline-block bg-[#C3C431] text-[#1C2D43] px-2 py-0.5 rounded text-[8px] sm:text-[10px] font-extrabold uppercase tracking-[0.16em]">
                                 SAM UNIVERSE
                               </span>
-                              <span className="text-[9px] sm:text-[11px] font-bold text-[#055E68] font-mono">
+                              <span className="text-[9px] sm:text-[11px] font-bold text-[#20709C] font-mono">
                                 PAGE 01
                               </span>
                             </div>
 
                             <div className="my-auto flex flex-col gap-2 sm:gap-3 py-2">
                               <p
-                                className="text-sm sm:text-xl font-black text-[#033F47] leading-tight"
+                                className="text-sm sm:text-xl font-black text-[#1C2D43] leading-tight"
                                 style={{
                                   fontFamily: "var(--font-about-rounded), sans-serif",
                                 }}
@@ -657,25 +657,25 @@ export default function Section01LearningApproach() {
                                 Moments Inside Campus Life
                               </p>
                               <div className="flex flex-col gap-2 opacity-30">
-                                <span className="h-[2px] w-11/12 bg-[#055E68] rounded-full" />
-                                <span className="h-[2px] w-9/12 bg-[#055E68] rounded-full" />
-                                <span className="h-[2px] w-10/12 bg-[#055E68] rounded-full" />
-                                <span className="hidden sm:block h-[2px] w-7/12 bg-[#055E68] rounded-full" />
+                                <span className="h-[2px] w-11/12 bg-[#EAF5F8] rounded-full" />
+                                <span className="h-[2px] w-9/12 bg-[#EAF5F8] rounded-full" />
+                                <span className="h-[2px] w-10/12 bg-[#EAF5F8] rounded-full" />
+                                <span className="hidden sm:block h-[2px] w-7/12 bg-[#EAF5F8] rounded-full" />
                               </div>
                             </div>
 
-                            <div className="flex items-center justify-between pt-2 border-t border-[#055E68]/15 text-[8px] sm:text-[10px] font-bold uppercase tracking-wider text-[#055E68]">
+                            <div className="flex items-center justify-between pt-2 border-t border-[#20709C]/15 text-[8px] sm:text-[10px] font-bold uppercase tracking-wider text-[#20709C]">
                               <span>Scroll to flip pages →</span>
                               <div className="flex items-center gap-1">
-                                <span className="w-2 h-2 rounded-full bg-[#FFE033]" />
-                                <span className="w-2 h-2 rounded-full bg-[#055E68]" />
+                                <span className="w-2 h-2 rounded-full bg-[#C3C431]" />
+                                <span className="w-2 h-2 rounded-full bg-[#EAF5F8]" />
                               </div>
                             </div>
                           </div>
                         ) : (
                           /* Sheet 1..5 Front: Real SAM Universe Student Photograph */
-                          <div className="relative h-full w-full p-2 sm:p-3 flex flex-col justify-between bg-[#FBF9F5]">
-                            <div className="relative flex-1 w-full overflow-hidden rounded-sm border border-[#055E68]/20 bg-[#044a53]">
+                          <div className="relative h-full w-full p-2 sm:p-3 flex flex-col justify-between bg-[#FFFFFF]">
+                            <div className="relative flex-1 w-full overflow-hidden rounded-sm border border-[#20709C]/20 bg-[#EAF5F8]">
                               <Image
                                 src={prevPhotoSheet!.nextPhoto}
                                 alt={prevPhotoSheet!.nextPhotoAlt}
@@ -685,11 +685,11 @@ export default function Section01LearningApproach() {
                                 className="object-cover"
                               />
                             </div>
-                            <div className="mt-1.5 sm:mt-2 flex items-center justify-between px-0.5 text-[9px] sm:text-[11px] font-bold uppercase tracking-wider text-[#055E68]">
+                            <div className="mt-1.5 sm:mt-2 flex items-center justify-between px-0.5 text-[9px] sm:text-[11px] font-bold uppercase tracking-wider text-[#20709C]">
                               <span className="truncate">
                                 {prevPhotoSheet!.nextLabel}
                               </span>
-                              <span className="font-mono text-[#033F47]/70">
+                              <span className="font-mono text-[#1C2D43]/70">
                                 {sheet.pageNumber}
                               </span>
                             </div>
@@ -702,29 +702,29 @@ export default function Section01LearningApproach() {
                       <div className={styles.flipFaceBack}>
                         <div className="relative h-full w-full flex flex-col justify-between p-3 sm:p-6 bg-[#FFFFFF]">
                           <div className="flex items-center justify-between gap-2">
-                            <span className="inline-block bg-[#FFE033] text-[#111315] px-2 py-0.5 rounded text-[8px] sm:text-[10px] font-extrabold uppercase tracking-[0.15em] truncate">
+                            <span className="inline-block bg-[#C3C431] text-[#1C2D43] px-2 py-0.5 rounded text-[8px] sm:text-[10px] font-extrabold uppercase tracking-[0.15em] truncate">
                               {sheet.backTag}
                             </span>
-                            <span className="text-[10px] sm:text-xs font-black font-mono text-[#055E68]">
+                            <span className="text-[10px] sm:text-xs font-black font-mono text-[#20709C]">
                               {sheet.pageNumber}
                             </span>
                           </div>
 
                           <div className="my-auto py-1">
                             <h3
-                              className="text-sm sm:text-2xl font-black text-[#033F47] leading-tight"
+                              className="text-sm sm:text-2xl font-black text-[#1C2D43] leading-tight"
                               style={{
                                 fontFamily: "var(--font-about-rounded), sans-serif",
                               }}
                             >
                               {sheet.backTitle}
                             </h3>
-                            <p className="mt-1.5 sm:mt-2.5 text-[10px] sm:text-sm leading-snug sm:leading-relaxed text-[#2B3036]">
+                            <p className="mt-1.5 sm:mt-2.5 text-[10px] sm:text-sm leading-snug sm:leading-relaxed text-[#1C2D43]">
                               {sheet.backCaption}
                             </p>
                           </div>
 
-                          <div className="flex items-center justify-between pt-2 border-t border-[#055E68]/15 text-[8px] sm:text-[10px] font-bold uppercase tracking-wider text-[#055E68]/80">
+                          <div className="flex items-center justify-between pt-2 border-t border-[#20709C]/15 text-[8px] sm:text-[10px] font-bold uppercase tracking-wider text-[#20709C]/80">
                             <span>SAM Universe</span>
                             <span className="hidden sm:inline">Madurai Campus</span>
                           </div>
@@ -739,25 +739,25 @@ export default function Section01LearningApproach() {
           </div>
 
           {/* Book Flip Progress Bar & Page Counter (strictly scroll-driven) */}
-          <div className="mt-3 sm:mt-3.5 flex flex-wrap items-center justify-center gap-3 text-xs font-bold uppercase tracking-[0.16em] text-white/90">
+          <div className="mt-3 sm:mt-3.5 flex flex-wrap items-center justify-center gap-3 text-xs font-bold uppercase tracking-[0.16em] text-[#1C2D43]/90">
             <span
               ref={pageCounterRef}
-              className="rounded-full bg-[#033F47]/90 border border-[#FFE033]/55 px-3.5 py-1 text-[10px] sm:text-[11px] font-mono text-[#FFE033]"
+              className="rounded-full bg-[#EAF5F8]/90 border border-[#C3C431]/55 px-3.5 py-1 text-[10px] sm:text-[11px] font-mono text-[#20709C]"
             >
               PAGE 01 / 07
             </span>
 
             <div
-              className="w-32 sm:w-44 h-1.5 rounded-full bg-white/20 overflow-hidden"
+              className="w-32 sm:w-44 h-1.5 rounded-full bg-[#20709C]/20 overflow-hidden"
               aria-hidden="true"
             >
               <div
                 ref={progressBarRef}
-                className="h-full w-full bg-[#FFE033] origin-left scale-x-0"
+                className="h-full w-full bg-[#C3C431] origin-left scale-x-0"
               />
             </div>
 
-            <span className="text-[10px] font-semibold tracking-[0.14em] text-white/75">
+            <span className="text-[10px] font-semibold tracking-[0.14em] text-[#1C2D43]/75">
               SCROLL TO FLIP
             </span>
           </div>
@@ -776,11 +776,11 @@ export default function Section01LearningApproach() {
         >
           <path
             d="M0 52 L240 28 L490 60 L780 18 L1090 54 L1320 26 L1440 44 L1440 90 L0 90 Z"
-            fill="#0A0D0F"
+            fill="#1C2D43"
           />
           <path
             d="M0 52 L240 28 L490 60 L780 18 L1090 54 L1320 26 L1440 44"
-            stroke="#FFE033"
+            stroke="#C3C431"
             strokeWidth="3"
             fill="none"
             opacity="0.7"

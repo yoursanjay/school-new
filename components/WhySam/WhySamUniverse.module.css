@@ -1,11 +1,18 @@
 .page {
-  --ink: #080808;
-  --paper: #ffffff;
-  --yellow: #ffe500;
-  --muted: #424242;
-  overflow: clip;
-  background: var(--ink);
-  color: var(--ink);
+  --why-navy: var(--school-navy, #0c1b33);
+  --why-blue: var(--school-blue, #1a365d);
+  --why-gold: var(--school-gold, #c99738);
+  --why-gold-light: var(--school-gold-light, #e6b85c);
+  --why-cream: var(--school-cream, #fbf9f5);
+  --why-cream-alt: var(--school-cream-alt, #f4efe6);
+  --why-charcoal: var(--school-charcoal, #1e242b);
+  --why-muted: var(--school-muted, #64748b);
+  --why-shadow: 12 27 49;
+  position: relative;
+  width: 100%;
+  overflow-x: clip;
+  background: var(--why-cream);
+  color: var(--why-charcoal);
   font-family: var(--font-sans), Arial, sans-serif;
 }
 
@@ -22,6 +29,15 @@
   margin: 0;
 }
 
+.page img {
+  display: block;
+}
+
+.page a:focus-visible {
+  outline: 3px solid var(--why-gold-light);
+  outline-offset: 5px;
+}
+
 .hero,
 .learning,
 .strength,
@@ -35,878 +51,1077 @@
 
 .hero {
   isolation: isolate;
-  min-height: 100svh;
+  display: flex;
+  min-height: min(940px, 100svh);
+  align-items: center;
   overflow: hidden;
-  background: var(--ink);
+  background: var(--why-navy);
+  color: var(--why-cream);
+  padding: clamp(8rem, 13vh, 10.5rem) clamp(1.25rem, 6vw, 6rem) 7rem;
 }
 
-.heroImage {
-  z-index: -3;
+.heroVisual,
+.heroShade,
+.journeyVisual,
+.journeyShade {
+  position: absolute;
+  inset: 0;
+}
+
+.heroVisual {
+  z-index: 0;
+  overflow: hidden;
+}
+
+.heroPhoto,
+.journeyPhoto {
   object-fit: cover;
-  object-position: 62% 48%;
+}
+
+.heroPhoto {
+  object-position: center 54%;
+  scale: 1.06;
 }
 
 .heroShade {
-  position: absolute;
-  z-index: -2;
-  inset: 0;
-  background: linear-gradient(90deg, rgb(8 8 8 / 12%), rgb(8 8 8 / 4%) 75%),
-    linear-gradient(0deg, rgb(8 8 8 / 22%), transparent 48%);
+  z-index: 1;
+  background:
+    linear-gradient(90deg, rgb(12 27 51 / 0.92) 0%, rgb(12 27 51 / 0.78) 38%, rgb(12 27 51 / 0.34) 73%, rgb(12 27 51 / 0.2) 100%),
+    linear-gradient(0deg, rgb(12 27 51 / 0.58) 0%, transparent 42%);
 }
 
-.heroSlash {
-  position: absolute;
-  z-index: -1;
-  inset: 0 auto 0 0;
-  width: min(78%, 1240px);
-  background: var(--yellow);
-  clip-path: polygon(0 0, 100% 0, 79% 100%, 0 100%);
+.heroInner,
+.sectionShell {
+  width: min(100%, 1320px);
+  margin-inline: auto;
 }
 
-.heroContent {
+.heroInner {
   position: relative;
-  display: flex;
-  min-height: 100svh;
-  width: min(100%, 1680px);
-  flex-direction: column;
-  justify-content: center;
-  margin: 0 auto;
-  padding: clamp(7rem, 12vh, 10rem) clamp(1.5rem, 7vw, 7.5rem) 4rem;
+  z-index: 2;
 }
 
 .heroCopy {
-  max-width: min(60vw, 860px);
+  width: min(100%, 1300px);
 }
 
 .heroEyebrow,
 .eyebrow,
-.eyebrowDark,
-.heroIndex,
-.learningNote,
-.photoCaption,
-.strengthPhotoCaption,
-.playFootnote,
-.playIndex,
-.playDetail,
-.creativitySignature,
-.creativityCaption,
+.eyebrowLight,
+.sectionNote,
+.heroFoot,
 .communityAside,
-.journeyCaption {
+.photoCaption {
   font-family: var(--font-geist-mono), "Courier New", monospace;
   font-size: 0.68rem;
   font-weight: 700;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.12em;
   line-height: 1.5;
   text-transform: uppercase;
 }
 
 .heroEyebrow {
-  margin-bottom: clamp(1.6rem, 4vh, 3.2rem) !important;
+  margin-bottom: clamp(1.2rem, 2.2vw, 2rem) !important;
+  color: var(--why-gold-light);
 }
 
 .heroTitle,
-.heading,
-.strengthHeading,
-.playHeading,
-.creativityHeading,
-.communityHeading,
+.sectionHeading,
+.sectionHeadingLight,
 .journeyHeading {
-  font-family: Impact, "Arial Narrow", var(--font-sans), sans-serif;
+  font-family: var(--font-why-display), Impact, "Arial Narrow", sans-serif;
   font-stretch: condensed;
   font-weight: 900;
-  letter-spacing: -0.025em;
-  line-height: 0.92;
+  letter-spacing: -0.035em;
+  line-height: 0.84;
   text-transform: uppercase;
 }
 
 .heroTitle {
   display: flex;
   flex-direction: column;
-  font-size: clamp(4.6rem, 10.8vw, 9.5rem);
-  letter-spacing: -0.03em;
+  align-items: flex-start;
+  max-width: none;
+  font-size: clamp(5rem, 9.3vw, 8.7rem);
 }
 
-.heroTitle > span:last-child {
+.heroTitle span {
+  display: block;
   white-space: nowrap;
 }
 
-.heroQuestion {
-  color: var(--paper);
+.heroTitle span + span {
+  color: var(--why-gold-light);
 }
 
 .heroSubhead {
-  max-width: 29rem;
-  margin-top: clamp(1.2rem, 3vh, 2rem) !important;
-  font-size: clamp(1rem, 1.35vw, 1.25rem);
-  font-weight: 600;
-  line-height: 1.45;
+  max-width: 39rem;
+  margin-top: clamp(1.5rem, 2.5vw, 2.2rem) !important;
+  color: rgb(255 255 255 / 0.9);
+  font-size: clamp(1rem, 1.25vw, 1.2rem);
+  line-height: 1.75;
+}
+
+.heroLink,
+.textLink,
+.playLink {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  gap: 0.85rem;
+  border-bottom: 1px solid currentColor;
+  font-family: var(--font-geist-mono), "Courier New", monospace;
+  font-size: 0.69rem;
+  font-weight: 800;
+  letter-spacing: 0.09em;
+  text-decoration: none;
+  transition: color 180ms ease, gap 180ms ease, background-color 180ms ease;
 }
 
 .heroLink {
-  display: inline-flex;
-  width: fit-content;
-  align-items: center;
-  gap: 1rem;
-  margin-top: 2rem;
-  border-bottom: 2px solid var(--ink);
-  padding: 0.65rem 0 0.5rem;
-  color: var(--ink);
-  font-family: var(--font-geist-mono), "Courier New", monospace;
-  font-size: 0.72rem;
-  font-weight: 800;
-  letter-spacing: 0.1em;
-  text-decoration: none;
-  transition: color 180ms ease, border-color 180ms ease;
+  margin-top: 1.6rem;
+  color: var(--why-cream);
 }
 
-.heroLink:hover {
-  border-color: var(--paper);
-  color: var(--paper);
-}
-
-.heroLink span {
+.heroLink span,
+.textLink span,
+.playLink span {
+  color: var(--why-gold-light);
   font-size: 1.15rem;
 }
 
-.heroIndex {
-  position: absolute;
-  right: clamp(1.5rem, 7vw, 7.5rem);
-  bottom: 2rem;
-  color: var(--paper);
+.heroLink:hover,
+.playLink:hover {
+  gap: 1.2rem;
+  color: var(--why-gold-light);
 }
 
-.heroIndex span {
-  color: var(--yellow);
+.heroFoot {
+  position: absolute;
+  z-index: 2;
+  right: clamp(1.25rem, 6vw, 6rem);
+  bottom: 1.75rem;
+  left: clamp(1.25rem, 6vw, 6rem);
+  display: flex;
+  justify-content: space-between;
+  color: rgb(255 255 255 / 0.78);
+  font-size: 0.58rem;
+}
+
+.learning,
+.strength,
+.creativity {
+  padding-block: clamp(5.5rem, 9vw, 8rem);
 }
 
 .learning {
-  z-index: 1;
-  background: var(--paper);
-  padding: clamp(5rem, 10vw, 9.5rem) clamp(1.5rem, 7vw, 7.5rem);
-}
-
-.learningLayout,
-.strengthLayout,
-.creativityLayout,
-.communityLayout,
-.journeyLayout {
-  display: grid;
-  width: min(100%, 1440px);
-  align-items: center;
-  gap: clamp(2.5rem, 7vw, 7rem);
-  margin: 0 auto;
+  background: var(--why-cream);
 }
 
 .learningLayout {
-  grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
+  display: grid;
+  grid-template-columns: minmax(0, 0.78fr) minmax(0, 1.22fr);
+  align-items: center;
+  gap: clamp(2.5rem, 6vw, 6rem);
 }
 
-.eyebrow,
-.eyebrowDark {
-  margin-bottom: 1.5rem !important;
+.learningHeader {
+  max-width: 36rem;
 }
 
 .eyebrow {
-  color: #585858;
+  margin-bottom: 1.15rem !important;
+  color: var(--why-gold);
 }
 
-.eyebrowDark {
-  color: #252525;
+.sectionHeading,
+.sectionHeadingLight {
+  font-size: clamp(4rem, 7vw, 7rem);
 }
 
-.heading,
-.strengthHeading,
-.playHeading,
-.creativityHeading,
-.communityHeading,
-.journeyHeading {
-  font-size: clamp(3.5rem, 7.2vw, 7rem);
+.sectionHeading {
+  color: var(--why-navy);
 }
 
-.heading span,
-.strengthHeading span,
-.playHeading span,
-.creativityHeading span,
-.communityHeading span,
-.journeyHeading span {
+.sectionHeading span,
+.sectionHeadingLight span {
   display: block;
 }
 
-.heading span {
-  color: #b7a500;
+.sectionHeading span {
+  color: var(--why-blue);
 }
 
 .bodyCopy,
-.bodyCopyLight,
-.journeyBody {
-  max-width: 34rem;
-  margin-top: 1.7rem !important;
-  font-size: clamp(1rem, 1.28vw, 1.15rem);
-  line-height: 1.7;
+.bodyCopyLight {
+  max-width: 40rem;
+  margin-top: 1.5rem !important;
+  font-size: clamp(1rem, 1.15vw, 1.12rem);
+  line-height: 1.8;
 }
 
 .bodyCopy {
-  color: #373737;
+  color: var(--why-charcoal);
 }
 
-.learningNote,
-.creativitySignature {
-  margin-top: 2.2rem !important;
-  color: var(--ink);
+.bodyCopyLight {
+  color: rgb(255 255 255 / 0.82);
 }
 
-.learningNote span,
-.creativitySignature span {
-  color: #b7a500;
+.sectionNote {
+  margin-top: 2rem !important;
+  color: var(--why-muted);
+  font-size: 0.6rem;
 }
 
-.learningBoard {
+.learningGallery {
+  display: grid;
+  min-height: clamp(450px, 48vw, 620px);
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  gap: clamp(0.75rem, 1.4vw, 1.25rem);
+}
+
+.learningPhoto,
+.strengthPhoto,
+.playCard,
+.creativityMain,
+.creativitySide,
+.communityMainPhoto,
+.communitySmallPhoto {
   position: relative;
-  min-height: clamp(430px, 43vw, 640px);
-}
-
-.photoFrame {
-  position: relative;
+  min-width: 0;
   overflow: hidden;
-  background: #d3d0c8;
+  border-radius: 1.2rem;
+  background: var(--why-cream-alt);
+}
+
+.learningPhoto {
+  min-height: 0;
+  box-shadow: 0 18px 42px rgb(var(--why-shadow) / 0.12);
+}
+
+.learningPhotoMain {
+  grid-row: 1 / 3;
+}
+
+.learningPhotoSideTop {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.learningPhotoSideBottom {
+  grid-column: 2;
+  grid-row: 2;
+}
+
+.photoWindow {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border-radius: inherit;
 }
 
 .photo {
   object-fit: cover;
+  scale: 1;
+  transition: scale 700ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.learningMainPhoto {
-  position: absolute;
-  top: 0;
-  right: 12%;
-  bottom: 8%;
-  left: 0;
-  clip-path: polygon(0 0, 100% 0, 94% 100%, 0 100%);
-}
-
-.learningDetailPhoto {
-  position: absolute;
-  right: 0;
-  bottom: 0;
-  width: 43%;
-  height: 43%;
-  border: 8px solid var(--paper);
-  clip-path: polygon(8% 0, 100% 0, 100% 100%, 0 100%);
+.learningPhoto:hover .photo,
+.strengthPhoto:hover .photo,
+.playCard:hover .photo,
+.creativityMain:hover .photo,
+.creativitySide:hover .photo,
+.communityMainPhoto:hover .photo,
+.communitySmallPhoto:hover .photo {
+  scale: 1.045;
 }
 
 .photoCaption {
   position: absolute;
+  z-index: 1;
   right: 0;
   bottom: 0;
   left: 0;
-  z-index: 1;
-  padding: 2rem 1rem 0.9rem;
-  background: linear-gradient(transparent, rgb(0 0 0 / 76%));
-  color: var(--paper);
-  font-size: 0.6rem;
+  display: flex;
+  min-height: 3.75rem;
+  align-items: flex-end;
+  gap: 0.7rem;
+  padding: 2.2rem 1rem 0.85rem;
+  background: linear-gradient(0deg, rgb(12 27 51 / 0.78), transparent);
+  color: #fff;
+  font-size: 0.59rem;
+  letter-spacing: 0.1em;
 }
 
-.learningMarker {
-  position: absolute;
-  top: 2%;
-  right: 0;
-  z-index: 2;
-  padding: 0.7rem 0.9rem;
-  background: var(--yellow);
-  color: var(--ink);
-  font-family: var(--font-geist-mono), "Courier New", monospace;
-  font-size: 0.62rem;
-  font-weight: 800;
-  letter-spacing: 0.12em;
+.photoCaption span {
+  color: var(--why-gold-light);
 }
 
 .strength {
-  background: var(--ink);
-  color: var(--paper);
-  padding: clamp(5rem, 9vw, 8.5rem) clamp(1.5rem, 7vw, 7.5rem);
+  background: #fff;
 }
 
 .strengthLayout {
-  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
-}
-
-.strengthPhoto {
-  min-height: clamp(430px, 48vw, 700px);
-  clip-path: polygon(0 0, 100% 0, 88% 100%, 0 100%);
-}
-
-.strengthPhotoCaption {
-  position: absolute;
-  right: 0;
-  bottom: 0;
-  left: 0;
-  padding: 3rem 1.4rem 1.2rem;
-  background: linear-gradient(transparent, rgb(0 0 0 / 70%));
-  color: var(--yellow);
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+  align-items: center;
+  gap: clamp(3rem, 7vw, 7rem);
 }
 
 .strengthCopy {
-  padding: 1rem 0;
+  grid-column: 2;
+  grid-row: 1;
+  max-width: 36rem;
 }
 
-.strengthCopy .eyebrow {
-  color: var(--yellow);
-}
-
-.strengthHeading span {
-  color: var(--yellow);
-}
-
-.bodyCopyLight {
-  color: rgb(255 255 255 / 82%);
-}
-
-.strengthWords {
+.strengthCollage {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 0.7rem;
-  margin-top: 2.6rem;
-  border-top: 1px solid rgb(255 255 255 / 28%);
-  padding-top: 1rem;
-  color: var(--yellow);
-  font-family: var(--font-geist-mono), "Courier New", monospace;
-  font-size: 0.66rem;
-  font-weight: 800;
-  letter-spacing: 0.09em;
+  min-height: clamp(440px, 46vw, 590px);
+  grid-column: 1;
+  grid-row: 1;
+  grid-template-columns: minmax(0, 1.1fr) repeat(2, minmax(0, 0.82fr));
+  grid-template-rows: minmax(0, 1fr) minmax(0, 0.82fr);
+  gap: clamp(0.6rem, 1.2vw, 1rem);
+}
+
+.strengthPhoto {
+  border-radius: 1rem;
+}
+
+.strengthPhoto1 {
+  grid-column: 1;
+  grid-row: 1 / 3;
+}
+
+.strengthPhoto2 {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.strengthPhoto3 {
+  grid-column: 3;
+  grid-row: 1;
+}
+
+.strengthPhoto4 {
+  grid-column: 2 / 4;
+  grid-row: 2;
+}
+
+.strengthPhoto .photoCaption {
+  min-height: 3rem;
+  padding: 1.8rem 0.8rem 0.7rem;
+  font-size: 0.52rem;
+}
+
+.strength .textLink {
+  margin-top: 1.25rem;
+  color: var(--why-navy);
+}
+
+.textLink:hover {
+  gap: 1.15rem;
+  color: var(--why-gold);
+}
+
+.textLink span {
+  color: var(--why-gold);
 }
 
 .play {
-  min-height: 100svh;
   overflow: hidden;
-  background: var(--yellow);
-  padding: clamp(5rem, 8vh, 7rem) clamp(1.5rem, 7vw, 7.5rem) 2rem;
+  background: var(--why-navy);
+  color: var(--why-cream);
+  padding-block: clamp(5.5rem, 9vw, 8rem);
 }
 
 .playHeader {
-  display: flex;
-  width: min(100%, 1440px);
-  align-items: end;
-  justify-content: space-between;
-  gap: 3rem;
-  margin: 0 auto 2.8rem;
-}
-
-.playHeading {
-  display: flex;
-  gap: 0.18em;
-  font-size: clamp(3.4rem, 7.2vw, 7.5rem);
-  white-space: nowrap;
-}
-
-.playHeading span:nth-child(2) {
-  color: var(--paper);
-  -webkit-text-stroke: 1px var(--ink);
-}
-
-.playIntro {
-  max-width: 24rem;
-  padding-bottom: 0.4rem;
-  font-size: 1rem;
-  font-weight: 600;
-  line-height: 1.6;
-}
-
-.playViewport {
-  width: min(100%, 1440px);
-  overflow: hidden;
-  margin: 0 auto;
-}
-
-.playTrack {
-  display: flex;
-  width: max-content;
-  gap: clamp(1rem, 2vw, 2rem);
-}
-
-.playFrame {
-  width: clamp(420px, 48vw, 720px);
-  flex: 0 0 auto;
-}
-
-.playImageFrame {
-  height: clamp(300px, 43vh, 480px);
-  clip-path: polygon(0 0, 100% 0, 92% 100%, 0 100%);
-}
-
-.playCaption {
   display: grid;
-  grid-template-columns: auto 1fr auto;
-  align-items: baseline;
-  gap: 1rem;
-  border-bottom: 2px solid var(--ink);
-  padding: 0.8rem 0.3rem 0.65rem;
+  grid-template-columns: minmax(0, 1.1fr) minmax(17rem, 0.7fr);
+  align-items: end;
+  gap: clamp(2rem, 5vw, 5rem);
+  margin-bottom: clamp(2.8rem, 5vw, 4.5rem);
 }
 
-.playIndex {
-  color: #4a4300;
+.eyebrowLight {
+  margin-bottom: 1.1rem !important;
+  color: var(--why-gold-light);
 }
 
-.playMoment {
-  font-family: Impact, "Arial Narrow", sans-serif;
-  font-size: clamp(1.7rem, 2.8vw, 2.7rem);
-  letter-spacing: -0.02em;
+.sectionHeadingLight {
+  color: var(--why-cream);
 }
 
-.playDetail {
-  font-size: 0.62rem;
-  letter-spacing: 0.05em;
-  text-transform: none;
+.sectionHeadingLight span {
+  color: var(--why-gold-light);
 }
 
-.playFootnote {
-  display: flex;
-  width: min(100%, 1440px);
-  justify-content: space-between;
-  margin: 1.4rem auto 0 !important;
-  font-size: 0.6rem;
+.playAside {
+  max-width: 34rem;
+  padding-bottom: 0.35rem;
 }
 
-.playScrollCue span {
-  font-size: 1.1rem;
+.playAside .bodyCopyLight {
+  margin-top: 0 !important;
+}
+
+.playLink {
+  margin-top: 0.85rem;
+  color: var(--why-cream);
+}
+
+.playGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.14fr) minmax(0, 0.95fr);
+  align-items: start;
+  gap: clamp(0.8rem, 1.8vw, 1.5rem);
+}
+
+.playCard {
+  aspect-ratio: 0.78 / 1;
+  border: 1px solid rgb(255 255 255 / 0.2);
+  border-radius: 1rem;
+}
+
+.playCard1 {
+  margin-top: 4rem;
+}
+
+.playCard2 {
+  aspect-ratio: 0.88 / 1;
+}
+
+.playCard3 {
+  margin-top: 7rem;
+}
+
+.play .photoCaption {
+  min-height: 4.5rem;
+  padding: 2.5rem 1rem 1rem;
+  font-size: 0.68rem;
 }
 
 .creativity {
-  background: var(--paper);
-  padding: clamp(5rem, 9vw, 8.5rem) clamp(1.5rem, 7vw, 7.5rem);
+  background: var(--why-cream-alt);
 }
 
 .creativityLayout {
-  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  display: grid;
+  grid-template-columns: minmax(0, 0.78fr) minmax(0, 1.22fr);
+  align-items: center;
+  gap: clamp(2.5rem, 6vw, 6rem);
 }
 
-.creativityHeading span {
-  color: #b7a500;
+.creativityCopy {
+  max-width: 36rem;
 }
 
-.creativityStage {
-  position: relative;
-  min-height: clamp(440px, 46vw, 660px);
+.creativityGallery {
+  display: grid;
+  min-height: clamp(470px, 49vw, 630px);
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
+  align-items: center;
+  gap: clamp(0.75rem, 1.5vw, 1.25rem);
 }
 
-.creativityMainPhoto {
-  position: absolute;
-  inset: 0 8% 9% 0;
-  clip-path: polygon(0 0, 100% 0, 100% 86%, 88% 100%, 0 100%);
+.creativityMain {
+  height: 84%;
+  min-height: 400px;
 }
 
-.creativityInsetPhoto {
-  position: absolute;
-  right: 0;
-  bottom: 0;
-  width: 42%;
-  height: 40%;
-  border: 8px solid var(--paper);
-  clip-path: polygon(0 0, 100% 0, 100% 100%, 14% 100%);
-}
-
-.creativityCaption {
-  position: absolute;
-  right: 0;
-  bottom: 0;
-  left: 0;
-  padding: 2.8rem 0.9rem 0.7rem;
-  background: linear-gradient(transparent, rgb(0 0 0 / 75%));
-  color: var(--yellow);
-  font-size: 0.55rem;
-}
-
-.creativityNumber {
-  position: absolute;
-  top: -1.7rem;
-  right: 1rem;
-  color: var(--yellow);
-  font-family: Impact, "Arial Narrow", sans-serif;
-  font-size: clamp(5rem, 10vw, 9rem);
-  line-height: 0.8;
-  mix-blend-mode: multiply;
+.creativitySide {
+  height: 68%;
+  min-height: 300px;
+  margin-top: 5rem;
 }
 
 .community {
   overflow: hidden;
-  background: var(--ink);
-  color: var(--paper);
-  padding: clamp(5rem, 9vw, 8.5rem) clamp(1.5rem, 7vw, 7.5rem);
+  background: var(--why-blue);
+  color: var(--why-cream);
+  padding-block: clamp(5.5rem, 9vw, 8rem);
 }
 
 .communityLayout {
-  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  display: grid;
+  grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
+  align-items: center;
+  gap: clamp(3rem, 7vw, 7rem);
 }
 
-.communityCopy .eyebrow {
-  color: var(--yellow);
+.communityCopy {
+  max-width: 34rem;
 }
 
-.communityHeading span {
-  color: var(--yellow);
+.community .sectionHeadingLight {
+  font-size: clamp(4.5rem, 8vw, 8rem);
 }
 
 .communityAside {
-  margin-top: 2.5rem !important;
-  border-top: 1px solid rgb(255 255 255 / 32%);
-  padding-top: 1rem;
-  color: rgb(255 255 255 / 72%);
+  margin-top: 2rem !important;
+  color: var(--why-gold-light);
+  font-size: 0.6rem;
 }
 
 .communityMosaic {
   position: relative;
-  min-height: clamp(420px, 44vw, 640px);
+  display: grid;
+  min-height: clamp(450px, 48vw, 620px);
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  align-items: center;
+  gap: clamp(0.75rem, 1.4vw, 1.25rem);
 }
 
 .communityMainPhoto {
-  position: absolute;
-  inset: 0 13% 7% 0;
-  clip-path: polygon(0 0, 100% 0, 91% 100%, 0 100%);
+  height: 84%;
+  min-height: 380px;
+  border-radius: 1.2rem;
 }
 
 .communitySmallPhoto {
-  position: absolute;
-  right: 0;
-  bottom: 0;
-  width: 43%;
-  height: 39%;
-  border: 8px solid var(--ink);
-  clip-path: polygon(9% 0, 100% 0, 100% 100%, 0 100%);
-}
-
-.communityRule {
-  position: absolute;
-  top: -1rem;
-  right: 4%;
-  width: 30%;
-  height: 0.6rem;
-  background: var(--yellow);
-  transform: skewX(-28deg);
+  height: 64%;
+  min-height: 270px;
+  margin-top: 5rem;
+  border-radius: 1.2rem;
 }
 
 .journey {
-  overflow: hidden;
-  background: var(--yellow);
-  padding: clamp(5rem, 9vw, 8.5rem) clamp(1.5rem, 7vw, 7.5rem);
-}
-
-.journeyLayout {
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-}
-
-.journeyHeading {
-  font-size: clamp(3.7rem, 7vw, 7rem);
-}
-
-.journeyHeading span {
-  color: var(--paper);
-  -webkit-text-stroke: 1px var(--ink);
-}
-
-.journeyBody {
-  color: #292500;
-}
-
-.journeyActions {
+  isolation: isolate;
   display: flex;
-  flex-wrap: wrap;
+  min-height: clamp(680px, 84svh, 920px);
   align-items: center;
-  gap: 1.2rem 2rem;
-  margin-top: 2.2rem;
+  overflow: hidden;
+  background: var(--why-navy);
+  color: var(--why-cream);
+  padding-block: clamp(6rem, 10vw, 9rem);
 }
 
-.journeyPrimary,
-.journeySecondary {
-  min-height: 48px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.8rem;
-  font-family: var(--font-geist-mono), "Courier New", monospace;
-  font-size: 0.68rem;
-  font-weight: 800;
-  letter-spacing: 0.06em;
-  text-decoration: none;
-  transition: background-color 180ms ease, color 180ms ease;
-}
-
-.journeyPrimary {
-  padding: 0.8rem 1.1rem;
-  background: var(--ink);
-  color: var(--paper);
-}
-
-.journeyPrimary:hover {
-  background: var(--paper);
-  color: var(--ink);
-}
-
-.journeySecondary {
-  border-bottom: 2px solid var(--ink);
-  color: var(--ink);
-}
-
-.journeySecondary:hover {
-  color: #5d5300;
+.journeyVisual {
+  z-index: 0;
+  overflow: hidden;
 }
 
 .journeyPhoto {
-  min-height: clamp(400px, 42vw, 620px);
-  clip-path: polygon(8% 0, 100% 0, 100% 100%, 0 100%);
+  object-position: center 55%;
+  scale: 1.04;
 }
 
-.journeyCaption {
-  position: absolute;
-  right: 0;
-  bottom: 0;
-  left: 0;
-  padding: 3rem 1rem 0.8rem;
-  background: linear-gradient(transparent, rgb(0 0 0 / 75%));
-  color: var(--paper);
-  font-size: 0.58rem;
+.journeyShade {
+  z-index: 1;
+  background:
+    linear-gradient(90deg, rgb(12 27 51 / 0.91) 0%, rgb(12 27 51 / 0.79) 46%, rgb(12 27 51 / 0.32) 100%),
+    linear-gradient(0deg, rgb(12 27 51 / 0.55), transparent 60%);
 }
 
-.page a:focus-visible {
-  outline: 3px solid #185adb;
-  outline-offset: 4px;
+.journey .sectionShell {
+  position: relative;
+  z-index: 2;
 }
 
-@media (max-width: 900px) {
-  body:has(.page) > nav[aria-label="Social media"] {
-    display: none;
+.journeyInner {
+  max-width: 1100px;
+}
+
+.journeyHeading {
+  max-width: 15ch;
+  color: var(--why-cream);
+  font-size: clamp(4.3rem, 9vw, 9rem);
+}
+
+.journeyHeading span {
+  display: block;
+  color: var(--why-gold-light);
+}
+
+.journeyInner .bodyCopyLight {
+  max-width: 38rem;
+}
+
+.journeyPrimary {
+  display: inline-flex;
+  min-width: 210px;
+  min-height: 56px;
+  align-items: center;
+  justify-content: center;
+  gap: 0.9rem;
+  margin-top: 1.75rem;
+  padding: 0.9rem 1.35rem;
+  border: 1px solid var(--why-gold);
+  border-radius: 0.25rem;
+  background: var(--why-gold);
+  color: var(--why-navy);
+  font-family: var(--font-geist-mono), "Courier New", monospace;
+  font-size: 0.72rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-decoration: none;
+  transition: background-color 180ms ease, color 180ms ease, transform 180ms ease;
+}
+
+.journeyPrimary:hover {
+  background: transparent;
+  color: var(--why-cream);
+  transform: translateY(-2px);
+}
+
+.journeyPrimary span {
+  font-size: 1rem;
+}
+
+@media (max-width: 1050px) {
+  .heroTitle {
+    font-size: clamp(5rem, 10vw, 8rem);
   }
 
-  .heroSlash {
-    width: 88%;
-    clip-path: polygon(0 0, 100% 0, 82% 100%, 0 100%);
+  .learningLayout,
+  .creativityLayout {
+    grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr);
+    gap: 2.5rem;
   }
 
-  .heroContent {
-    padding-right: 1.5rem;
-    padding-left: clamp(1.5rem, 6vw, 4rem);
+  .strengthLayout {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+    gap: 3rem;
   }
 
-  .heroCopy {
-    max-width: 68vw;
+  .strengthCollage {
+    min-height: 480px;
+    grid-template-columns: minmax(0, 1fr) repeat(2, minmax(0, 0.78fr));
+  }
+
+  .communityLayout {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    gap: 3rem;
+  }
+}
+
+@media (max-width: 760px) {
+  .hero {
+    min-height: 800px;
+    min-height: max(800px, 100svh);
+    padding: 8rem 1.35rem 6rem;
+  }
+
+  .heroPhoto {
+    object-position: 55% center;
+  }
+
+  .heroShade {
+    background:
+      linear-gradient(90deg, rgb(12 27 51 / 0.84), rgb(12 27 51 / 0.4)),
+      linear-gradient(0deg, rgb(12 27 51 / 0.76), rgb(12 27 51 / 0.12) 72%);
   }
 
   .heroTitle {
-    font-size: clamp(4.5rem, 12vw, 7rem);
+    font-size: clamp(4.5rem, 12vw, 6.8rem);
   }
 
-  .heading,
-  .strengthHeading,
-  .creativityHeading,
-  .communityHeading,
-  .journeyHeading {
-    font-size: clamp(2.8rem, 9vw, 4.5rem);
+  .heroTitle span {
+    white-space: normal;
+  }
+
+  .heroCopy {
+    width: calc(100% - 2.75rem);
+    margin-left: 2.75rem;
+  }
+
+  .heroSubhead {
+    max-width: 33rem;
+    font-size: 1rem;
+  }
+
+  .heroFoot {
+    right: 1.35rem;
+    bottom: 1.35rem;
+    left: 1.35rem;
+    font-size: 0.52rem;
+  }
+
+  .sectionShell {
+    width: calc(100% - 2.7rem);
   }
 
   .learningLayout,
   .strengthLayout,
   .creativityLayout,
-  .communityLayout,
-  .journeyLayout {
-    grid-template-columns: 1fr;
-    gap: 3rem;
+  .communityLayout {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 2.5rem;
   }
 
-  .learningBoard,
-  .creativityStage,
-  .communityMosaic {
-    min-height: min(78vw, 600px);
-  }
-
-  .strengthPhoto {
-    min-height: min(86vw, 620px);
+  .learningGallery {
+    min-height: clamp(470px, 84vw, 620px);
   }
 
   .strengthCopy {
-    grid-row: 1;
+    max-width: 40rem;
+  }
+
+  .strengthCollage {
+    width: 100%;
+    min-height: clamp(410px, 72vw, 540px);
   }
 
   .playHeader {
-    align-items: flex-start;
-    flex-direction: column;
-    gap: 1.4rem;
+    display: block;
   }
 
-  .playIntro {
-    max-width: 38rem;
+  .playAside {
+    margin-top: 1.5rem;
   }
 
-  .playFrame {
-    width: min(78vw, 620px);
+  .playGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
   }
 
-  .playImageFrame {
-    height: min(48vw, 420px);
+  .playCard,
+  .playCard1,
+  .playCard2,
+  .playCard3 {
+    min-height: 0;
+    aspect-ratio: 0.86 / 1;
+    margin-top: 0;
   }
 
-  .journeyPhoto {
-    min-height: min(76vw, 560px);
+  .playCard2 {
+    margin-top: 2rem;
+  }
+
+  .playCard3 {
+    grid-column: 1 / 3;
+    width: 72%;
+    aspect-ratio: 1.2 / 1;
+    justify-self: center;
+    margin-top: 0.6rem;
+  }
+
+  .creativityGallery {
+    width: 100%;
+    min-height: clamp(420px, 80vw, 580px);
+  }
+
+  .creativityMain {
+    min-height: 360px;
+  }
+
+  .creativitySide {
+    min-height: 270px;
+    margin-top: 3rem;
+  }
+
+  .communityMosaic {
+    width: 100%;
+    min-height: clamp(430px, 82vw, 570px);
+  }
+
+  .communityMainPhoto {
+    min-height: 350px;
+  }
+
+  .communitySmallPhoto {
+    min-height: 260px;
+    margin-top: 3rem;
+  }
+
+  .journey {
+    min-height: 760px;
+    min-height: max(760px, 86svh);
+  }
+
+  .journeyHeading {
+    font-size: clamp(4.3rem, 11vw, 6.7rem);
   }
 }
 
-@media (max-width: 600px) {
+@media (max-width: 520px) {
   .hero {
-    min-height: 88svh;
-  }
-
-  .heroImage {
-    object-position: 58% center;
-  }
-
-  .heroSlash {
-    width: 90%;
-    clip-path: polygon(0 0, 100% 0, 78% 100%, 0 100%);
-  }
-
-  .heroContent {
-    min-height: 88svh;
-    justify-content: center;
-    padding: 7rem 1.25rem 5rem;
-  }
-
-  .heroCopy {
-    max-width: 100%;
-  }
-
-  .heroEyebrow {
-    max-width: 17rem;
-    font-size: 0.58rem;
+    min-height: max(760px, 100svh);
+    padding: 7.5rem 1.15rem 5.2rem;
   }
 
   .heroTitle {
-    font-size: clamp(4.1rem, 17vw, 6.2rem);
-    line-height: 0.92;
+    font-size: clamp(3.7rem, 13.2vw, 5.1rem);
+    letter-spacing: -0.045em;
+    line-height: 0.87;
+  }
+
+  .heroEyebrow,
+  .eyebrow,
+  .eyebrowLight {
+    font-size: 0.59rem;
   }
 
   .heroSubhead {
-    max-width: 19rem;
-    font-size: 0.95rem;
+    max-width: 29rem;
+    font-size: 1rem;
   }
 
-  .heroIndex {
-    right: 1.25rem;
-    bottom: 1rem;
+  .heroTitle span {
+    white-space: normal;
+  }
+
+  .heroLink,
+  .textLink,
+  .playLink {
+    min-height: 46px;
+    font-size: 0.62rem;
+  }
+
+  .heroFoot {
+    right: 1.15rem;
+    left: 1.15rem;
+    font-size: 0.47rem;
+  }
+
+  .sectionShell {
+    width: calc(100% - 2.3rem);
   }
 
   .learning,
   .strength,
   .play,
   .creativity,
-  .community,
-  .journey {
-    padding-right: 1.25rem;
-    padding-left: 1.25rem;
+  .community {
+    padding-block: 4.5rem;
   }
 
-  .heading,
-  .strengthHeading,
-  .creativityHeading,
-  .communityHeading,
-  .journeyHeading {
-    font-size: clamp(2.7rem, 11.4vw, 4rem);
+  .learningLayout,
+  .strengthLayout,
+  .creativityLayout,
+  .communityLayout {
+    gap: 1.8rem;
   }
 
-  .learningBoard,
-  .creativityStage,
-  .communityMosaic {
-    min-height: 112vw;
+  .sectionHeading,
+  .sectionHeadingLight {
+    font-size: clamp(3.4rem, 12vw, 5rem);
+    line-height: 0.88;
   }
 
-  .learningMainPhoto {
-    right: 7%;
-    bottom: 11%;
+  .bodyCopy,
+  .bodyCopyLight {
+    margin-top: 1.1rem !important;
+    font-size: 1rem;
+    line-height: 1.7;
   }
 
-  .learningDetailPhoto,
-  .creativityInsetPhoto,
-  .communitySmallPhoto {
-    width: 52%;
-    height: 36%;
-    border-width: 5px;
+  .sectionNote {
+    margin-top: 1.5rem !important;
+    font-size: 0.53rem;
+  }
+
+  .learningGallery {
+    min-height: 0;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.85fr);
+    grid-template-rows: 1.15fr 0.85fr;
+    gap: 0.65rem;
+  }
+
+  .learningPhoto {
+    min-height: 0;
+    aspect-ratio: 1 / 1;
+    border-radius: 0.85rem;
+  }
+
+  .learningPhotoMain {
+    grid-row: 1 / 3;
+    aspect-ratio: auto;
+  }
+
+  .learningPhotoSideTop {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .learningPhotoSideBottom {
+    grid-column: 2;
+    grid-row: 2;
+  }
+
+  .photoCaption {
+    min-height: 3.1rem;
+    gap: 0.4rem;
+    padding: 1.8rem 0.65rem 0.6rem;
+    font-size: 0.48rem;
+    letter-spacing: 0.08em;
+  }
+
+  .strengthCollage {
+    min-height: 0;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: auto;
+    gap: 0.65rem;
   }
 
   .strengthPhoto {
-    min-height: 112vw;
+    min-height: 0;
+    aspect-ratio: 0.95 / 1;
+    border-radius: 0.8rem;
   }
 
-  .strengthWords {
-    gap: 0.35rem;
-    font-size: 0.55rem;
-    letter-spacing: 0.04em;
+  .strengthPhoto1 {
+    grid-column: 1 / 3;
+    grid-row: auto;
+    aspect-ratio: 1.55 / 1;
   }
 
-  .play {
-    min-height: auto;
-    padding-top: 4.5rem;
-    padding-bottom: 1.5rem;
+  .strengthPhoto2 {
+    grid-column: 1;
+    grid-row: auto;
   }
 
-  .playHeading {
-    flex-wrap: wrap;
-    gap: 0.08em 0.18em;
-    font-size: clamp(3.2rem, 14vw, 5rem);
-    white-space: normal;
-  }
-
-  .playViewport {
-    width: calc(100% + 1.25rem);
-    overflow-x: auto;
-    overscroll-behavior-x: contain;
-    scroll-snap-type: x mandatory;
-    scrollbar-color: var(--ink) transparent;
-  }
-
-  .playTrack {
-    gap: 1rem;
-    padding-right: 1.25rem;
-  }
-
-  .playFrame {
-    width: 82vw;
-    scroll-snap-align: start;
-  }
-
-  .playImageFrame {
-    height: 60vw;
-  }
-
-  .playCaption {
-    grid-template-columns: auto 1fr;
-    gap: 0.5rem 0.8rem;
-  }
-
-  .playDetail {
+  .strengthPhoto3 {
     grid-column: 2;
+    grid-row: auto;
   }
 
-  .playFootnote {
-    gap: 1rem;
-    font-size: 0.54rem;
+  .strengthPhoto4 {
+    grid-column: 1 / 3;
+    grid-row: auto;
+    aspect-ratio: 1.55 / 1;
   }
 
-  .journeyLayout {
-    gap: 2.4rem;
+  .playHeader {
+    margin-bottom: 2rem;
   }
 
-  .journeyPhoto {
-    min-height: 106vw;
+  .playAside {
+    margin-top: 1.15rem;
   }
 
-  .journeyActions {
-    align-items: flex-start;
-    flex-direction: column;
-    gap: 1rem;
+  .playGrid {
+    gap: 0.65rem;
+  }
+
+  .playCard,
+  .playCard1,
+  .playCard2 {
+    aspect-ratio: 0.8 / 1;
+    border-radius: 0.8rem;
+  }
+
+  .playCard2 {
+    margin-top: 1.2rem;
+  }
+
+  .playCard3 {
+    width: 88%;
+    aspect-ratio: 1.15 / 1;
+    border-radius: 0.8rem;
+  }
+
+  .play .photoCaption {
+    min-height: 3.4rem;
+    padding: 1.9rem 0.65rem 0.65rem;
+    font-size: 0.55rem;
+  }
+
+  .creativityGallery {
+    min-height: 0;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.8fr);
+    gap: 0.65rem;
+  }
+
+  .creativityMain,
+  .creativitySide {
+    min-height: 0;
+    height: auto;
+    aspect-ratio: 0.8 / 1;
+    border-radius: 0.85rem;
+  }
+
+  .creativitySide {
+    aspect-ratio: 0.72 / 1;
+    margin-top: 2rem;
+  }
+
+  .communityMosaic {
+    min-height: 0;
+    grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.82fr);
+    gap: 0.65rem;
+  }
+
+  .communityMainPhoto,
+  .communitySmallPhoto {
+    min-height: 0;
+    height: auto;
+    aspect-ratio: 0.82 / 1;
+    border-radius: 0.85rem;
+  }
+
+  .communitySmallPhoto {
+    aspect-ratio: 0.72 / 1;
+    margin-top: 2rem;
+  }
+
+  .communityAside {
+    margin-top: 1.4rem !important;
+    font-size: 0.53rem;
+  }
+
+  .journey {
+    min-height: max(720px, 88svh);
+    padding-block: 5rem;
+  }
+
+  .journeyShade {
+    background:
+      linear-gradient(90deg, rgb(12 27 51 / 0.86), rgb(12 27 51 / 0.42)),
+      linear-gradient(0deg, rgb(12 27 51 / 0.78), rgb(12 27 51 / 0.16) 76%);
+  }
+
+  .journeyHeading {
+    font-size: clamp(3.7rem, 12vw, 5.4rem);
+    line-height: 0.88;
+  }
+
+  .journeyPrimary {
+    width: 100%;
+    min-height: 54px;
+  }
+}
+
+@media (max-width: 360px) {
+  .heroTitle {
+    font-size: 3.35rem;
+  }
+
+  .sectionHeading,
+  .sectionHeadingLight {
+    font-size: 3.1rem;
+  }
+
+  .photoCaption {
+    font-size: 0.43rem;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .page {
+    scroll-behavior: auto;
+  }
+
   .page *,
   .page *::before,
   .page *::after {
     scroll-behavior: auto !important;
     transition-duration: 0.01ms !important;
+  }
+
+  .page .photo,
+  .page .heroPhoto,
+  .page .journeyPhoto {
+    scale: 1;
+  }
+
+  .page a:hover,
+  .page figure:hover .photo {
+    transform: none;
+    scale: 1;
   }
 }

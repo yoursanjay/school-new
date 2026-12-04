@@ -8,43 +8,57 @@ export default function CommunitySection() {
       className={styles.community}
       aria-labelledby="community-heading"
     >
-      <div className={styles.communityLayout}>
-        <div className={styles.communityCopy} data-reveal-group>
-          <p className={styles.eyebrow} data-reveal-item>06 / A COMMUNITY THAT INSPIRES</p>
-          <h2 id="community-heading" className={styles.communityHeading} data-reveal-item>
-            GROW
-            <span>TOGETHER.</span>
-          </h2>
-          <p className={styles.bodyCopyLight} data-reveal-item>
-            A school community is built in everyday moments: learning beside
-            one another, sharing wonder, and showing care.
-          </p>
-          <p className={styles.communityAside} data-reveal-item>
-            MANY VOICES. ONE SHARED SPACE.
-          </p>
-        </div>
+      <div className={styles.sectionShell}>
+        <div className={styles.communityLayout}>
+          <div className={styles.communityCopy} data-reveal-group>
+            <p className={styles.eyebrowLight} data-reveal-item>
+              06 / A COMMUNITY THAT INSPIRES
+            </p>
+            <h2 id="community-heading" className={styles.sectionHeadingLight} data-reveal-item>
+              GROW
+              <span>TOGETHER.</span>
+            </h2>
+            <p className={styles.bodyCopyLight} data-reveal-item>
+              A school community is built in everyday moments: learning beside
+              one another, sharing wonder, and showing care.
+            </p>
+            <p className={styles.communityAside} data-reveal-item>
+              MANY VOICES. ONE SHARED SPACE.
+            </p>
+          </div>
 
-        <div className={styles.communityMosaic}>
-          <figure className={`${styles.communityMainPhoto} ${styles.photoFrame}`} data-diagonal>
-            <Image
-              src="/img/about/special-every-child.webp"
-              alt="Young students sharing a close-up encounter with a parrot"
-              fill
-              sizes="(max-width: 800px) 88vw, 46vw"
-              className={styles.photo}
-              data-parallax
-            />
-          </figure>
-          <figure className={`${styles.communitySmallPhoto} ${styles.photoFrame}`} data-diagonal>
-            <Image
-              src="/img/about/special-educators.webp"
-              alt="School educators gathered together on campus"
-              fill
-              sizes="(max-width: 800px) 52vw, 28vw"
-              className={styles.photo}
-            />
-          </figure>
-          <span className={styles.communityRule} aria-hidden="true" />
+          <div className={styles.communityMosaic} data-reveal-group>
+            <figure className={styles.communityMainPhoto}>
+              <div className={styles.photoWindow} data-image-reveal>
+                <Image
+                  src="/img/about/letter-trekking.webp"
+                  alt="Students exploring a wooded trail together"
+                  fill
+                  sizes="(max-width: 800px) 88vw, 48vw"
+                  className={styles.photo}
+                  data-parallax
+                />
+              </div>
+              <figcaption className={styles.photoCaption} data-reveal-item>
+                EXPERIENCES SHARED
+              </figcaption>
+            </figure>
+            <figure className={styles.communitySmallPhoto}>
+              <div className={styles.photoWindow} data-image-reveal>
+                <Image
+                  src="/img/about/special-educators.webp"
+                  alt="SAM educators gathered together on campus"
+                  fill
+                  sizes="(max-width: 800px) 65vw, 32vw"
+                  className={styles.photo}
+                  data-parallax
+                />
+              </div>
+              <figcaption className={styles.photoCaption} data-reveal-item>
+                EDUCATORS AT THE HEART
+              </figcaption>
+            </figure>
+          </div>
         </div>
       </div>
     </section>

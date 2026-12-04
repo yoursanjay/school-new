@@ -17,6 +17,7 @@ export default function PosterPopup() {
   );
   const router = useRouter();
   const pathname = usePathname();
+  const isLeadershipPage = pathname === "/leadership-team";
 
   const handleClose = useCallback(() => {
     setIsOpen(false);
@@ -28,7 +29,7 @@ export default function PosterPopup() {
   }, [pathname, router]);
 
   useEffect(() => {
-    if (!isMounted || !isOpen) return;
+    if (!isMounted || !isOpen || isLeadershipPage) return;
 
     // Prevent background scrolling while popup is open
     const originalOverflow = document.body.style.overflow;
@@ -47,9 +48,9 @@ export default function PosterPopup() {
       document.body.style.overflow = originalOverflow;
       window.removeEventListener("keydown", handleKeyDown);
     };
-  }, [isMounted, isOpen, handleClose]);
+  }, [isMounted, isOpen, isLeadershipPage, handleClose]);
 
-  if (!isMounted || !isOpen || pathname === "/poster") {
+  if (!isMounted || !isOpen || pathname === "/poster" || isLeadershipPage) {
     return null;
   }
 

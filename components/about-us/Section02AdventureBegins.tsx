@@ -105,11 +105,11 @@ export default function Section02AdventureBegins() {
     >
       {/* Subtle architectural dark teal radial glow */}
       <div
-        className="pointer-events-none absolute top-1/4 left-1/4 w-[480px] h-[480px] rounded-full bg-[#087A87]/18 blur-[140px]"
+        className="pointer-events-none absolute top-1/4 left-1/4 w-[480px] h-[480px] rounded-full bg-[#EAF5F8]/18 blur-[140px]"
         aria-hidden="true"
       />
       <div
-        className="pointer-events-none absolute bottom-16 right-10 w-[340px] h-[340px] rounded-full bg-[#FFE033]/8 blur-[120px]"
+        className="pointer-events-none absolute bottom-16 right-10 w-[340px] h-[340px] rounded-full bg-[#C3C431]/8 blur-[120px]"
         aria-hidden="true"
       />
 
@@ -131,7 +131,7 @@ export default function Section02AdventureBegins() {
               <div className="relative flex items-end justify-between mb-1 sm:mb-2 px-4 sm:px-6">
                 <p
                   aria-hidden="true"
-                  className={`${styles.revealBlock} text-white/95 font-medium text-base sm:text-xl tracking-[0.65em] uppercase select-none`}
+                  className={`${styles.revealBlock} text-[#1C2D43]/95 font-medium text-base sm:text-xl tracking-[0.65em] uppercase select-none`}
                   style={{
                     fontFamily: "var(--font-about-block), sans-serif",
                     transitionDelay: "30ms",
@@ -154,7 +154,7 @@ export default function Section02AdventureBegins() {
                     alt="Excited SAM student cutout cheering with backpack"
                     width={850}
                     height={542}
-                    className="w-full h-auto object-contain drop-shadow-[0_12px_20px_rgba(0,0,0,0.75)]"
+                    className="w-full h-auto object-contain drop-shadow-[0_12px_20px_rgba(28,45,67,0.75)]"
                   />
                 </div>
               </div>
@@ -172,7 +172,7 @@ export default function Section02AdventureBegins() {
                       onFocus={() => setActiveLetter(item)}
                       onClick={() => setActiveLetter(item)}
                       aria-label={`${item.letter}: ${item.caption}`}
-                      className={`${styles.adventureLetterCard} group relative aspect-[1/1.04] w-full bg-transparent border-0 p-0 cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#FFE033] rounded-md`}
+                      className={`${styles.adventureLetterCard} group relative aspect-[1/1.04] w-full bg-transparent border-0 p-0 cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#C3C431] rounded-md`}
                     >
                       <div
                         className={`${styles.adventureLetterMask} w-full h-full`}
@@ -229,8 +229,8 @@ export default function Section02AdventureBegins() {
                               height="230"
                               fill={
                                 isSelected
-                                  ? "rgba(255, 224, 51, 0.14)"
-                                  : "rgba(5, 94, 104, 0.08)"
+                                  ? "rgba(195,196,49,0.14)"
+                                  : "rgba(32,112,156,0.08)"
                               }
                             />
                           </g>
@@ -245,8 +245,8 @@ export default function Section02AdventureBegins() {
                             fill="none"
                             stroke={
                               isSelected
-                                ? "#FFE033"
-                                : "rgba(255, 255, 255, 0.28)"
+                                ? "#C3C431"
+                                : "rgba(255,255,255,0.28)"
                             }
                             strokeWidth={isSelected ? "3.4" : "1.8"}
                             style={{
@@ -264,7 +264,7 @@ export default function Section02AdventureBegins() {
                       {idx === 0 && (
                         <span
                           aria-hidden="true"
-                          className="hidden sm:block absolute -bottom-2 -right-2 w-3 h-3 rounded-full bg-[#FFE033] pointer-events-none"
+                          className="hidden sm:block absolute -bottom-2 -right-2 w-3 h-3 rounded-full bg-[#C3C431] pointer-events-none"
                         />
                       )}
                     </button>
@@ -285,14 +285,14 @@ export default function Section02AdventureBegins() {
                     alt="Joyful SAM student jumping with rainbow hula hoop"
                     width={683}
                     height={808}
-                    className="w-full h-auto object-contain drop-shadow-[0_14px_24px_rgba(0,0,0,0.8)]"
+                    className="w-full h-auto object-contain drop-shadow-[0_14px_24px_rgba(28,45,67,0.8)]"
                   />
                 </div>
 
                 {/* Small explorer character accent perched on right edge between V and T */}
                 <div
                   aria-hidden="true"
-                  className={`${styles.cutoutCharacter} hidden sm:flex pointer-events-none absolute -right-4 top-[35%] w-16 h-16 items-center justify-center rounded-full bg-[#055E68] border-2 border-[#FFE033] shadow-[0_10px_24px_rgba(0,0,0,0.65)] z-20`}
+                  className={`${styles.cutoutCharacter} hidden sm:flex pointer-events-none absolute -right-4 top-[35%] w-16 h-16 items-center justify-center rounded-full bg-[#EAF5F8] border-2 border-[#C3C431] shadow-[0_10px_24px_rgba(28,45,67,0.65)] z-20`}
                   style={{
                     transitionDelay: "520ms",
                     transform:
@@ -302,8 +302,8 @@ export default function Section02AdventureBegins() {
                   <svg viewBox="0 0 40 40" className="w-9 h-9" fill="none">
                     <path
                       d="M8 24C14 21 20 21 26 24C29 25.5 32 24 34 22L28 11L19 16L13 10L6 20L8 24Z"
-                      fill="#FFE033"
-                      stroke="#0A0D0F"
+                      fill="#C3C431"
+                      stroke="#1C2D43"
                       strokeWidth="2"
                       strokeLinejoin="round"
                     />
@@ -315,13 +315,13 @@ export default function Section02AdventureBegins() {
               {/* Bottom "B E G I N S !" */}
               <p
                 aria-hidden="true"
-                className={`${styles.revealBlock} mt-4 sm:mt-5 text-center text-white font-semibold text-base sm:text-xl md:text-2xl tracking-[0.58em] uppercase select-none`}
+                className={`${styles.revealBlock} mt-4 sm:mt-5 text-center text-[#1C2D43] font-semibold text-base sm:text-xl md:text-2xl tracking-[0.58em] uppercase select-none`}
                 style={{
                   fontFamily: "var(--font-about-block), sans-serif",
                   transitionDelay: "580ms",
                 }}
               >
-                BEGINS<span className="text-[#FFE033]">!</span>
+                BEGINS<span className="text-[#20709C]">!</span>
               </p>
             </div>
           </div>
@@ -331,15 +331,15 @@ export default function Section02AdventureBegins() {
           =============================================================== */}
           <div className="lg:col-span-5 flex flex-col justify-center">
             <div
-              className={`${styles.revealBlock} border-l-4 border-[#FFE033] pl-5 sm:pl-7`}
+              className={`${styles.revealBlock} border-l-4 border-[#C3C431] pl-5 sm:pl-7`}
               style={{ transitionDelay: "220ms" }}
             >
-              <h3 className="text-3xl sm:text-4xl md:text-[42px] font-extrabold text-white leading-[1.12] tracking-tight">
+              <h3 className="text-3xl sm:text-4xl md:text-[42px] font-extrabold text-[#1C2D43] leading-[1.12] tracking-tight">
                 Every Student Has a Story to{" "}
-                <span className="text-[#FFE033]">Discover.</span>
+                <span className="text-[#20709C]">Discover.</span>
               </h3>
 
-              <p className="mt-5 text-base sm:text-[17px] leading-[1.7] text-white/85 max-w-[52ch]">
+              <p className="mt-5 text-base sm:text-[17px] leading-[1.7] text-[#1C2D43]/85 max-w-[52ch]">
                 Every day at SAM Universe brings new opportunities to explore,
                 discover, learn and grow. From classroom activities to sports,
                 creativity and teamwork, we make every learning experience
@@ -349,11 +349,11 @@ export default function Section02AdventureBegins() {
 
             {/* Interactive Letter Photo Spotlight (syncs when hovering/tapping any letter) */}
             <div
-              className={`${styles.revealBlock} mt-8 p-4 sm:p-5 rounded-2xl bg-[#11181B] border border-white/12 shadow-[0_18px_38px_rgba(0,0,0,0.45)]`}
+              className={`${styles.revealBlock} mt-8 p-4 sm:p-5 rounded-2xl bg-[#EAF5F8] border border-[#20709C]/15 shadow-[0_18px_38px_rgba(28,45,67,0.45)]`}
               style={{ transitionDelay: "340ms" }}
             >
               <div className="flex items-center gap-4">
-                <div className="relative w-20 h-20 sm:w-24 sm:h-24 shrink-0 overflow-hidden rounded-xl border-2 border-[#FFE033]">
+                <div className="relative w-20 h-20 sm:w-24 sm:h-24 shrink-0 overflow-hidden rounded-xl border-2 border-[#C3C431]">
                   <Image
                     src={activeLetter.photo}
                     alt={activeLetter.caption}
@@ -364,17 +364,17 @@ export default function Section02AdventureBegins() {
                 </div>
                 <div className="min-w-0">
                   <div className="flex items-center gap-2">
-                    <span className="inline-flex items-center justify-center w-7 h-7 rounded-md bg-[#FFE033] text-[#0A0D0F] font-black text-sm">
+                    <span className="inline-flex items-center justify-center w-7 h-7 rounded-md bg-[#C3C431] text-[#1C2D43] font-black text-sm">
                       {activeLetter.letter}
                     </span>
-                    <span className="text-xs font-bold uppercase tracking-[0.16em] text-[#35C6D4]">
+                    <span className="text-xs font-bold uppercase tracking-[0.16em] text-[#20709C]">
                       Inside The Letter
                     </span>
                   </div>
-                  <p className="mt-1.5 text-base sm:text-lg font-bold text-white truncate">
+                  <p className="mt-1.5 text-base sm:text-lg font-bold text-[#1C2D43] truncate">
                     {activeLetter.caption}
                   </p>
-                  <p className="mt-0.5 text-xs text-white/65">
+                  <p className="mt-0.5 text-xs text-[#1C2D43]/65">
                     Tap or hover any letter of ADVENTURE to preview campus life.
                   </p>
                 </div>
@@ -391,8 +391,8 @@ export default function Section02AdventureBegins() {
                       onClick={() => setActiveLetter(item)}
                       className={`px-2.5 py-1 rounded-md text-xs font-extrabold transition-colors cursor-pointer ${
                         selected
-                          ? "bg-[#FFE033] text-[#0A0D0F]"
-                          : "bg-white/8 text-white/75 hover:bg-white/15 hover:text-white"
+                          ? "bg-[#C3C431] text-[#1C2D43]"
+                          : "bg-[#EAF5F8] text-[#1C2D43]/75 hover:bg-[#95D3E8]/35 hover:text-[#1C2D43]"
                       }`}
                     >
                       {item.letter}
@@ -417,7 +417,7 @@ export default function Section02AdventureBegins() {
         >
           <path
             d="M0 36 C 280 78, 560 12, 860 54 C 1100 84, 1290 22, 1440 42 L 1440 90 L 0 90 Z"
-            fill="#066B77"
+            fill="#20709C"
           />
         </svg>
       </div>

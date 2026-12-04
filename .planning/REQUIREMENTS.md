@@ -1,74 +1,58 @@
-# Requirements: Sri Aurobindo Mira Universal School Transport Page
+# Requirements: Sri Aurobindo Mira Universal School Leadership Team Page
 
-**Defined:** 2026-12-02
-**Core Value:** Help families understand the school's transport services and safety practices through a clear, trustworthy, and polished page.
+**Defined:** 2026-12-04
+**Core Value:** Present the school's verified leadership and educators in a clear, polished, and trustworthy experience.
 
-## v1 Requirements
+## Active Phase 1 Requirements
 
-### Hero and Services
+### Editorial Hero and Leadership Profiles
 
-- [ ] **HERO-01**: The `/transport` page presents the school identity, existing site navigation, the heading “Safe Journeys. Brighter Futures.”, the supplied supporting copy, a school bus photograph, and an “Explore Transport” action.
-- [ ] **SERV-01**: The page presents the four requested transport-service cards with readable labels, accessible icons, and responsive card layouts.
-- [ ] **SERV-02**: GPS availability is presented as pending school verification, not as a confirmed service.
+- [ ] **LEAD-HERO-01**: `/leadership-team` presents the exact requested headline and supporting copy with a prominent existing school photograph and an editorial layout.
+- [ ] **LEAD-PROFILE-01**: The page preserves Er. M.C. Abilash's existing Director designation, biography, and verified school facts in a consistent feature profile; no unverified individual portrait is substituted.
+- [ ] **LEAD-TEAM-01**: The existing educator group, leadership pillars, and metrics remain present with clear hierarchy and responsive presentation; no people, credentials, or achievements are added.
 
-### Safety and Routes
+### Quality and Integration
 
-- [ ] **SAFE-01**: The page presents “Safety Comes First”, the supplied description, a suitable transport-assistance photograph, and the three requested safety points.
-- [ ] **ROUT-01**: The page presents “A Smooth Ride Every Day”, its supplied description, and a route illustration with a bus, location markers, and a school; it does not invent actual stop names or schedules.
+- [ ] **LEAD-RESP-01**: The layout adapts to desktop, tablet, and mobile (including 1440px and 390px) without horizontal overflow or clipped copy.
+- [ ] **LEAD-MOTION-01**: Hero and section reveals, card lift, and image hover effects use transform/opacity, remain subtle, and do not hide information on touch devices.
+- [ ] **LEAD-A11Y-01**: Semantic landmarks, meaningful image alternatives, visible focus, and `prefers-reduced-motion` behavior are present.
+- [ ] **LEAD-BRAND-01**: UI colors are limited to the eight supplied SAM colors; photographs retain natural color and typography follows existing site conventions.
+- [ ] **LEAD-SITE-01**: The existing shared navbar and the root-layout Life of SAM footer appear once and are not modified.
+- [ ] **LEAD-SCOPE-01**: Application-code changes are limited to `/leadership-team` and its page-specific resources; no other route, global style, shared component, API, or dependency changes.
 
-### Guidelines and Parent Trust
+## Deferred Phase 2 Requirements
 
-- [ ] **GUID-01**: The page presents the three requested transport-guideline cards with their supplied descriptions.
-- [ ] **PARN-01**: The page presents “What Parents Value” and the testimonial text supplied by the user, without inventing a parent name or attribution.
-- [ ] **CTA-01**: The closing call to action uses the supplied heading and links “Contact the School” to the existing `/contact-us` route.
-
-### Site Integration and Quality
-
-- [ ] **SITE-01**: The route uses the existing shared navbar and the exact Life of SAM footer already rendered by the root layout; shared chrome is not duplicated or modified.
-- [ ] **RESP-01**: The page adapts to desktop, tablet, and mobile layouts, keeps hero text before its image on mobile, supports the requested card grids, and avoids horizontal overflow.
-- [ ] **A11Y-01**: The page uses semantic structure, meaningful image alternatives, keyboard-visible focus, reduced-motion support, and touch-friendly interactions.
-- [ ] **MOTN-01**: Page-specific transitions include subtle scroll reveals, image/card hover feedback, and smooth anchor navigation without excessive motion or touch-only hover behavior.
-- [ ] **SEO-01**: The route retains descriptive page metadata and uses optimized local images, loading below-the-fold imagery lazily where supported.
-- [ ] **SCOPE-01**: Application-code changes remain limited to `/transport` and its necessary page-specific components, styles, or assets; no other route, shared component, global style, token, API, or dependency is changed.
-
-## v2 Requirements
-
-(None identified — all requested page behavior is in the current scope.)
+Transport requirements HERO-01, SERV-01, SERV-02, SAFE-01, ROUT-01, GUID-01, PARN-01, CTA-01, SITE-01, RESP-01, A11Y-01, MOTN-01, SEO-01, and SCOPE-01 remain deferred to Phase 2.
 
 ## Out of Scope
 
 | Feature | Reason |
 |---------|--------|
-| Changes to other routes or shared site chrome | The requested change must remain confined to `/transport`; the existing shared navbar and footer must stay untouched. |
-| Actual route lists, pickup times, or stop locations | These operational facts were not provided and must not be fabricated. |
-| A confirmed GPS-tracking claim | Existing content does not verify GPS availability; display it as conditional pending confirmation. |
-| New backend features, APIs, or dependencies | The page can use existing routing, components, styles, and assets. |
+| Changes to routes other than `/leadership-team` | Phase 1 is explicitly page-scoped; the `/about-us/leadership-team` route is not included. |
+| New leadership profiles, individual portraits, qualifications, titles, or achievements | Existing verified content is the source of truth; missing facts must not be fabricated. |
+| Changes to shared navigation, footer, global styles, APIs, or dependencies | The page can be redesigned with existing project capabilities. |
 
 ## Traceability
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| HERO-01 | Phase 1 | Pending |
-| SERV-01 | Phase 1 | Pending |
-| SERV-02 | Phase 1 | Pending |
-| SAFE-01 | Phase 1 | Pending |
-| ROUT-01 | Phase 1 | Pending |
-| GUID-01 | Phase 1 | Pending |
-| PARN-01 | Phase 1 | Pending |
-| CTA-01 | Phase 1 | Pending |
-| SITE-01 | Phase 1 | Pending |
-| RESP-01 | Phase 1 | Pending |
-| A11Y-01 | Phase 1 | Pending |
-| MOTN-01 | Phase 1 | Pending |
-| SEO-01 | Phase 1 | Pending |
-| SCOPE-01 | Phase 1 | Pending |
+| LEAD-HERO-01 | Phase 1 | Pending |
+| LEAD-PROFILE-01 | Phase 1 | Pending |
+| LEAD-TEAM-01 | Phase 1 | Pending |
+| LEAD-RESP-01 | Phase 1 | Pending |
+| LEAD-MOTION-01 | Phase 1 | Pending |
+| LEAD-A11Y-01 | Phase 1 | Pending |
+| LEAD-BRAND-01 | Phase 1 | Pending |
+| LEAD-SITE-01 | Phase 1 | Pending |
+| LEAD-SCOPE-01 | Phase 1 | Pending |
+| Transport requirements (14) | Phase 2 | Deferred |
 
 **Coverage:**
-- v1 requirements: 14 total
-- Mapped to phases: 14
+- Active phase requirements: 9 total
+- Mapped to phases: 9
 - Unmapped: 0
 - Coverage: 100%
 
 ---
-*Requirements defined: 2026-12-02*
-*Last updated: 2026-12-02 after initial definition*
+*Requirements defined: 2026-12-04*
+*Transport requirements retained as deferred Phase 2 scope*

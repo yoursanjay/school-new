@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import Link from 'next/link';
 import styles from './WhySamUniverse.module.css';
 
 export default function JourneySection() {
@@ -8,38 +9,34 @@ export default function JourneySection() {
       className={styles.journey}
       aria-labelledby="journey-heading"
     >
-      <div className={styles.journeyLayout}>
-        <div className={styles.journeyCopy} data-reveal-group>
-          <p className={styles.eyebrowDark} data-reveal-item>07 / BEGIN HERE</p>
-          <h2 id="journey-heading" className={styles.journeyHeading} data-reveal-item>
-            YOUR JOURNEY
-            <span>STARTS HERE.</span>
-          </h2>
-          <p className={styles.journeyBody} data-reveal-item>
-            Bring your questions, your interests, and the person you are
-            becoming. Take a closer look at life at SAM Universe.
+      <div className={styles.journeyVisual} aria-hidden="true">
+        <Image
+          src="/img/about/campus-entrance.webp"
+          alt=""
+          fill
+          sizes="100vw"
+          className={styles.journeyPhoto}
+          data-parallax
+        />
+      </div>
+      <div className={styles.journeyShade} aria-hidden="true" />
+      <div className={styles.sectionShell}>
+        <div className={styles.journeyInner} data-reveal-group>
+          <p className={styles.eyebrowLight} data-reveal-item>
+            07 / BEGIN HERE
           </p>
-          <div className={styles.journeyActions} data-reveal-item>
-            <a className={styles.journeyPrimary} href="/garden#admissions">
-              EXPLORE ADMISSIONS <span aria-hidden="true">↗</span>
-            </a>
-            <a className={styles.journeySecondary} href="/contact-us">
-              TALK TO OUR TEAM
-            </a>
-          </div>
+          <h2 id="journey-heading" className={styles.journeyHeading} data-reveal-item>
+            EVERY CHILD HAS A UNIQUE STORY.
+            <span>LET IT BEGIN AT SAM.</span>
+          </h2>
+          <p className={styles.bodyCopyLight} data-reveal-item>
+            Discover a learning journey that encourages every child to explore,
+            learn and grow.
+          </p>
+          <Link className={styles.journeyPrimary} href="/garden#admissions" data-reveal-item>
+            EXPLORE ADMISSIONS <span aria-hidden="true">↗</span>
+          </Link>
         </div>
-
-        <figure className={`${styles.journeyPhoto} ${styles.photoFrame}`} data-diagonal>
-          <Image
-            src="/img/about/campus-entrance.webp"
-            alt="Entrance to Sri Aurobindo Mira Universal School in Madurai"
-            fill
-            sizes="(max-width: 800px) 88vw, 48vw"
-            className={styles.photo}
-            data-parallax
-          />
-          <figcaption className={styles.journeyCaption}>SRI AUROBINDO MIRA UNIVERSAL SCHOOL · MADURAI</figcaption>
-        </figure>
       </div>
     </section>
   );

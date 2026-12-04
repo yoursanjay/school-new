@@ -1,24 +1,22 @@
 import Image from 'next/image';
+import Link from 'next/link';
 import styles from './WhySamUniverse.module.css';
 
-const moments = [
-  {
-    image: '/img/about/letter-archery.webp',
-    alt: 'A student practicing archery outdoors',
-    title: 'FOCUS',
-    detail: 'Find your aim.',
-  },
+const opportunities = [
   {
     image: '/img/about/letter-dance.webp',
-    alt: 'Students rehearsing a dance together',
-    title: 'RHYTHM',
-    detail: 'Move as one.',
+    alt: 'Students moving together during a dance activity',
+    title: 'Dance',
+  },
+  {
+    image: '/img/about/letter-archery.webp',
+    alt: 'Students practicing archery outdoors',
+    title: 'Archery',
   },
   {
     image: '/img/about/letter-equestrian.webp',
-    alt: 'A student riding a horse on the school riding track',
-    title: 'COURAGE',
-    detail: 'Take the next step.',
+    alt: 'A student riding a horse during an equestrian activity',
+    title: 'Equestrian',
   },
 ];
 
@@ -29,48 +27,53 @@ export default function PlaySection() {
       className={styles.play}
       aria-labelledby="play-heading"
     >
-      <div className={styles.playHeader} data-reveal-group>
-        <div>
-          <p className={styles.eyebrowDark} data-reveal-item>04 / MOVEMENT & EXPRESSION</p>
-          <h2 id="play-heading" className={styles.playHeading} data-reveal-item>
-            PLAY.
-            <span>PERFORM.</span>
-            <span>EXCEL.</span>
-          </h2>
+      <div className={styles.sectionShell}>
+        <div className={styles.playHeader}>
+          <div className={styles.playTitleBlock} data-reveal-group>
+            <p className={styles.eyebrowLight} data-reveal-item>
+              04 / MOVEMENT &amp; EXPRESSION
+            </p>
+            <h2 id="play-heading" className={styles.sectionHeadingLight} data-reveal-item>
+              MOVE WITH
+              <span>CONFIDENCE.</span>
+            </h2>
+          </div>
+          <div className={styles.playAside} data-reveal-group>
+            <p className={styles.bodyCopyLight} data-reveal-item>
+              Dance, archery and equestrian activities offer students different
+              ways to move, focus and express themselves.
+            </p>
+            <Link className={styles.playLink} href="#feature-cards" data-reveal-item>
+              EXPLORE CREATIVE LEARNING
+              <span aria-hidden="true">↗</span>
+            </Link>
+          </div>
         </div>
-        <p className={styles.playIntro} data-reveal-item>
-          Movement, practice, rhythm and teamwork. Find your pace, then make the
-          most of every chance to take part.
-        </p>
-      </div>
 
-      <div className={styles.playViewport} data-play-viewport>
-        <div className={styles.playTrack} data-play-track>
-          {moments.map((moment, index) => (
-            <figure className={styles.playFrame} key={moment.title}>
-              <div className={`${styles.playImageFrame} ${styles.photoFrame}`} data-diagonal>
+        <div className={styles.playGrid} data-reveal-group>
+          {opportunities.map((item, index) => (
+            <figure
+              className={`${styles.playCard} ${styles[`playCard${index + 1}`]}`}
+              key={item.title}
+            >
+              <div className={styles.photoWindow} data-image-reveal>
                 <Image
-                  src={moment.image}
-                  alt={moment.alt}
+                  src={item.image}
+                  alt={item.alt}
                   fill
-                  sizes="(max-width: 767px) 82vw, 48vw"
+                  sizes="(max-width: 680px) 90vw, (max-width: 1000px) 55vw, 40vw"
                   className={styles.photo}
+                  data-parallax
                 />
               </div>
-              <figcaption className={styles.playCaption}>
-                <span className={styles.playIndex}>0{index + 1}</span>
-                <span className={styles.playMoment}>{moment.title}</span>
-                <span className={styles.playDetail}>{moment.detail}</span>
+              <figcaption className={styles.photoCaption}>
+                <span>0{index + 1}</span>
+                {item.title}
               </figcaption>
             </figure>
           ))}
         </div>
       </div>
-
-      <p className={styles.playFootnote}>
-        <span>SPORT · STAGE · OUTDOORS</span>
-        <span className={styles.playScrollCue}>SCROLL TO MOVE <span aria-hidden="true">→</span></span>
-      </p>
     </section>
   );
 }

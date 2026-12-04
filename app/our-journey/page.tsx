@@ -14,7 +14,7 @@ export default function OurJourneyPage() {
       <Navbar />
       <main
         id="hero"
-        className="min-h-screen w-full overflow-x-clip bg-[#F7F5F0] pt-[84px] sm:pt-[90px]"
+        className="min-h-screen w-full overflow-x-clip bg-[#EAF5F8] pt-[84px] sm:pt-[90px]"
       >
         <OurJourneyClient />
       </main>
